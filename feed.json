@@ -1,3 +1,1937 @@
 {
-  "posts": []
+ "posts": [
+  {
+   "slug": "ghk-cu-gene-expression-data-copper-peptide",
+   "title": "GHK-Cu and the genome: what gene-expression data reveal about the copper tripeptide",
+   "dek": "A review in the International Journal of Molecular Sciences maps how the plasma tripeptide GHK is associated with shifts in roughly a third of human genes in expression datasets.",
+   "date": "2026-12-18",
+   "topic": "mechanisms",
+   "compounds": [
+    "ghk-cu"
+   ],
+   "keyFindings": [
+    "GHK (glycyl-L-histidyl-L-lysine) was first identified in human plasma in 1973 [1].",
+    "Reported plasma levels fall from about 200 ng/mL at age 20 to about 80 ng/mL by age 60 [1].",
+    "In Connectivity Map data, about 31.2% of human genes changed expression by 50% or more in the presence of GHK [1]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "A small peptide with a long research history"
+    },
+    {
+     "t": "p",
+     "text": "GHK is a naturally occurring tripeptide with a strong affinity for copper(II) ions. It was first described in 1973 as a factor in human plasma that supported the survival of liver cells in culture, and its copper complex, GHK-Cu, has been studied since then across cell, tissue and animal models [1]."
+    },
+    {
+     "t": "p",
+     "text": "The 2018 review by Pickart and Margolina notes that circulating GHK declines with age, from roughly 200 ng/mL at age 20 to about 80 ng/mL by age 60, which is one reason the molecule has drawn interest in research on tissue maintenance [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Reading the Connectivity Map"
+    },
+    {
+     "t": "p",
+     "text": "The central contribution of the review is its analysis of the Broad Institute Connectivity Map, a public database of gene-expression profiles recorded after cells are exposed to small molecules. In those profiles, about 31.2% of human genes shifted expression by 50% or more with GHK, with 59% of the affected genes increasing and 41% decreasing [1]."
+    },
+    {
+     "t": "p",
+     "text": "The authors group the affected genes into pathways tied to extracellular-matrix remodeling, antioxidant responses, the ubiquitin-proteasome system and nerve-related signaling. They argue that copper binding alone does not account for the breadth of these gene-level effects [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Where the evidence stands"
+    },
+    {
+     "t": "p",
+     "text": "Most of the work summarized is laboratory and animal research, with only a small number of human studies. An earlier review from the same group details the skin-matrix findings that motivated much of this work [2]. Expression data describe association rather than clinical effect, and the authors frame them as a map for further research."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Pickart L, Margolina A. Regenerative and protective actions of the GHK-Cu peptide in the light of the new gene data. Int J Mol Sci. 2018;19(7):1987.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29986520/"
+    },
+    {
+     "label": "Pickart L, Vasquez-Soltero JM, Margolina A. GHK peptide as a natural modulator of multiple cellular pathways in skin regeneration. Biomed Res Int. 2015.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26236730/"
+    }
+   ],
+   "stats": [
+    {
+     "value": "31.2%",
+     "label": "Human genes shifting ≥50% in Connectivity Map data"
+    },
+    {
+     "value": "1973",
+     "label": "Year GHK was first identified in plasma"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "ghk-peptide-skin-matrix-remodeling-research",
+   "title": "How GHK peptide modulates skin-matrix pathways: a review of the laboratory evidence",
+   "dek": "Research summarized in BioMed Research International links the GHK tripeptide to collagen, glycosaminoglycan and protease pathways involved in tissue remodeling.",
+   "date": "2026-12-18",
+   "topic": "mechanisms",
+   "compounds": [
+    "ghk-cu"
+   ],
+   "keyFindings": [
+    "Laboratory studies associate GHK-Cu with increased synthesis of collagen, elastin and glycosaminoglycans [1].",
+    "GHK is reported to influence both matrix-degrading enzymes and their inhibitors, a balance central to remodeling [1][2].",
+    "Wound-model evidence comes largely from rabbit, rat and pig studies [2]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "Why researchers study GHK in skin models"
+    },
+    {
+     "t": "p",
+     "text": "Skin is a convenient system for studying tissue remodeling, because the extracellular matrix there is continuously built and broken down. The 2015 review by Pickart and colleagues collects decades of laboratory work on how the copper complex GHK-Cu interacts with that cycle [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Matrix building and breakdown"
+    },
+    {
+     "t": "p",
+     "text": "In fibroblast cultures, GHK-Cu has been associated with increased production of collagen, elastin, decorin and glycosaminoglycans, the structural molecules that give connective tissue its strength and hydration [1]. The review also describes effects on metalloproteinases, the enzymes that clear damaged matrix, and on their tissue inhibitors, suggesting a role in balancing removal and rebuilding rather than pushing in one direction [1]."
+    },
+    {
+     "t": "p",
+     "text": "A 2018 follow-up review places these findings alongside newer gene-expression data and lists the animal wound models in which GHK-Cu has been studied, including rabbits, rats and pigs [2]."
+    },
+    {
+     "t": "h2",
+     "text": "What remains open"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Most findings come from cell culture and animal models [2].",
+      "Human data are limited to a few small studies [2].",
+      "Mechanisms beyond copper delivery remain an active research question [2]."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Pickart L, Vasquez-Soltero JM, Margolina A. GHK peptide as a natural modulator of multiple cellular pathways in skin regeneration. Biomed Res Int. 2015.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/26236730/"
+    },
+    {
+     "label": "Pickart L, Margolina A. Regenerative and protective actions of the GHK-Cu peptide in the light of the new gene data. Int J Mol Sci. 2018;19(7):1987.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29986520/"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "nad-plus-ageing-metabolism-nature-reviews",
+   "title": "NAD+ and cellular ageing: what a Nature Reviews synthesis says about the decline",
+   "dek": "A review in Nature Reviews Molecular Cell Biology explains why NAD+ levels fall with age and how precursor molecules are being studied to restore them.",
+   "date": "2026-12-18",
+   "topic": "mechanisms",
+   "compounds": [
+    "nad-plus"
+   ],
+   "keyFindings": [
+    "NAD+ levels decline with age across multiple tissues in model organisms and humans [1].",
+    "The decline reflects both higher consumption, by enzymes such as CD38 and PARPs, and changes in synthesis [1].",
+    "Rodent studies of NAD-boosting molecules report effects across metabolic, muscle and neural models [2]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "A coenzyme at the center of metabolism"
+    },
+    {
+     "t": "p",
+     "text": "Nicotinamide adenine dinucleotide (NAD+) carries electrons in energy metabolism and is consumed as a substrate by signaling enzymes, including sirtuins, PARPs and CD38. The 2021 review by Covarrubias and colleagues brings together evidence that cellular NAD+ falls with age in many tissues [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Why levels fall"
+    },
+    {
+     "t": "p",
+     "text": "The review attributes the decline to an imbalance between production and use. Consumption rises with age, notably through CD38 on immune cells and PARP activity linked to DNA repair, while synthesis through the salvage pathway may not keep pace [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Restoring NAD+ in research models"
+    },
+    {
+     "t": "p",
+     "text": "Precursors such as nicotinamide riboside (NR) and nicotinamide mononucleotide (NMN) raise NAD+ in experimental systems. A 2018 review in Cell Metabolism catalogs the in vivo evidence, describing rodent studies in metabolic, muscle, cardiac and neural models [2]. Both reviews emphasize that translating these findings into human research requires controlled trials, several of which are now under way [1][2]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Covarrubias AJ, Perrone R, Grozio A, Verdin E. NAD+ metabolism and its roles in cellular processes during ageing. Nat Rev Mol Cell Biol. 2021;22:119-141.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7963035/"
+    },
+    {
+     "label": "Rajman L, Chwalek K, Sinclair DA. Therapeutic potential of NAD-boosting molecules: the in vivo evidence. Cell Metab. 2018;27(3):529-547.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6342515/"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "nicotinamide-riboside-raises-nad-controlled-trial",
+   "title": "Controlled crossover trial finds nicotinamide riboside raises NAD+ about 60% in older adults",
+   "dek": "A randomized, placebo-controlled study in Nature Communications reported that the NAD+ precursor was well tolerated and increased NAD+ in blood cells of healthy middle-aged and older adults.",
+   "date": "2026-12-18",
+   "topic": "clinical",
+   "compounds": [
+    "nad-plus"
+   ],
+   "keyFindings": [
+    "NAD+ in peripheral blood mononuclear cells rose about 60% versus placebo [1].",
+    "No serious adverse events were reported, and adherence exceeded 95% [1].",
+    "Cardiovascular readouts were exploratory and framed as hypotheses for larger trials [1]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "Study design"
+    },
+    {
+     "t": "p",
+     "text": "Martens and colleagues ran a randomized, double-blind, placebo-controlled crossover trial with two six-week phases. Thirty healthy middle-aged and older adults were randomized and 24 completed both phases [1]."
+    },
+    {
+     "t": "h2",
+     "text": "What the trial measured"
+    },
+    {
+     "t": "p",
+     "text": "The primary aims were tolerability and changes in NAD+ metabolism. Nicotinamide riboside raised NAD+ in peripheral blood mononuclear cells by about 60% compared with placebo, and the related metabolite NAAD rose nearly fivefold [1]."
+    },
+    {
+     "t": "p",
+     "text": "Adverse events were mild and similar between conditions, and no serious adverse events occurred [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Reading the exploratory results"
+    },
+    {
+     "t": "p",
+     "text": "The authors also looked at blood pressure and arterial stiffness. Trends appeared, but did not reach significance after correction for multiple comparisons, and the authors describe them as hypotheses for larger studies. For the broader biology of why NAD+ declines with age, see the review by Covarrubias and colleagues [2]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Martens CR, et al. Chronic nicotinamide riboside supplementation is well-tolerated and elevates NAD+ in healthy middle-aged and older adults. Nat Commun. 2018;9:1286.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5876407/"
+    },
+    {
+     "label": "Covarrubias AJ, et al. NAD+ metabolism and its roles in cellular processes during ageing. Nat Rev Mol Cell Biol. 2021.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7963035/"
+    }
+   ],
+   "badge": "Controlled trial",
+   "stats": [
+    {
+     "value": "~60%",
+     "label": "NAD+ increase in blood cells vs placebo"
+    },
+    {
+     "value": "24",
+     "label": "Participants completing both phases"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "retatrutide-triumph-4-knee-osteoarthritis-phase-3",
+   "title": "Retatrutide meets both co-primary endpoints in TRIUMPH-4, its first Phase 3 readout",
+   "dek": "In 445 adults with obesity and knee osteoarthritis, the triple agonist reduced body weight and knee-pain scores compared with placebo over 68 weeks.",
+   "date": "2026-12-18",
+   "topic": "clinical",
+   "compounds": [
+    "retatrutide"
+   ],
+   "keyFindings": [
+    "TRIUMPH-4 randomized 445 adults with obesity or overweight and knee osteoarthritis [1].",
+    "Mean body-weight change reached −28.7% in the highest dose arm versus −2.1% with placebo (efficacy estimand) [1].",
+    "Results from TRIUMPH-4 and TRIUMPH-1-OA appear in an accepted New England Journal of Medicine manuscript [2]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "The first Phase 3 result for a triple agonist"
+    },
+    {
+     "t": "p",
+     "text": "Retatrutide acts on three receptors at once: GIP, GLP-1 and glucagon. TRIUMPH-4, announced on December 11, 2025, was the first of its Phase 3 trials to report. The 68-week, double-blind study randomized 445 adults with obesity or overweight and knee osteoarthritis, without diabetes, to one of two retatrutide dose arms or placebo [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Co-primary endpoints"
+    },
+    {
+     "t": "p",
+     "text": "The trial had two co-primary endpoints: percent change in body weight and change in the WOMAC pain score, a standard osteoarthritis measure. Under the efficacy estimand, mean body-weight change was −28.7% and −26.4% in the two retatrutide arms versus −2.1% with placebo. WOMAC pain fell by about 74% to 76% in the retatrutide arms versus about 40% with placebo [1]."
+    },
+    {
+     "t": "p",
+     "text": "An accepted New England Journal of Medicine manuscript reports TRIUMPH-4 together with the companion TRIUMPH-1-OA trial, with results under the treatment-regimen estimand in the same direction [2]. Gastrointestinal events were the most common adverse events, and serious adverse events were more frequent with retatrutide than placebo [2]."
+    },
+    {
+     "t": "h2",
+     "text": "Road to approval"
+    },
+    {
+     "t": "timeline",
+     "steps": [
+      {
+       "label": "Phase 2 obesity trial published",
+       "date": "Jun 2023",
+       "done": true
+      },
+      {
+       "label": "TRIUMPH-4 topline (Phase 3)",
+       "date": "Dec 2025",
+       "done": true
+      },
+      {
+       "label": "Further TRIUMPH Phase 3 readouts",
+       "date": "2026",
+       "done": true
+      },
+      {
+       "label": "Regulatory submission",
+       "date": "Planned",
+       "done": false
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Eli Lilly and Company. TRIUMPH-4 topline results press release. Dec 11, 2025.",
+     "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-delivered-weight-loss-average"
+    },
+    {
+     "label": "Schnitzer TJ, et al. Retatrutide once weekly in adults with knee osteoarthritis pain and obesity. N Engl J Med. 2026 (accepted manuscript).",
+     "url": "https://eprints.whiterose.ac.uk/id/eprint/247091/1/NEJMoa2610676-manuscript.pdf"
+    },
+    {
+     "label": "ClinicalTrials.gov. NCT05931367 (TRIUMPH-4).",
+     "url": "https://clinicaltrials.gov/study/NCT05931367"
+    }
+   ],
+   "badge": "Phase 3",
+   "stats": [
+    {
+     "value": "445",
+     "label": "Adults randomized"
+    },
+    {
+     "value": "68 wks",
+     "label": "Trial duration"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "retatrutide-triple-agonist-phase-2-nejm-mechanism",
+   "title": "Inside retatrutide: how a single peptide engages GIP, GLP-1 and glucagon receptors",
+   "dek": "Preclinical work in Cell Metabolism and a Phase 2 trial in the New England Journal of Medicine laid the foundation for the triple agonist now in Phase 3.",
+   "date": "2026-12-18",
+   "topic": "mechanisms",
+   "compounds": [
+    "retatrutide"
+   ],
+   "keyFindings": [
+    "Retatrutide (LY3437943) was engineered as a single peptide with agonist activity at GIP, GLP-1 and glucagon receptors [1].",
+    "The 48-week Phase 2 trial enrolled 338 adults with obesity [2].",
+    "Mean body-weight change reached −24.2% in the highest dose arm at 48 weeks versus −2.1% with placebo [2]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "Engineering a triple agonist"
+    },
+    {
+     "t": "p",
+     "text": "Coskun and colleagues described LY3437943, now named retatrutide, in Cell Metabolism in 2022. The molecule is a single peptide designed to activate three receptors involved in energy balance: GIP and GLP-1, which act on appetite and insulin secretion, and glucagon, which is associated with energy expenditure [1]."
+    },
+    {
+     "t": "p",
+     "text": "The paper reported preclinical studies in rodent models and early clinical pharmacology, including a pharmacokinetic profile compatible with once-weekly administration [1]."
+    },
+    {
+     "t": "h2",
+     "text": "The Phase 2 trial"
+    },
+    {
+     "t": "p",
+     "text": "In 2023, Jastreboff and colleagues published a 48-week Phase 2 trial in 338 adults with obesity. Body weight fell in a dose-dependent way, reaching a mean of −24.2% in the highest dose arm at 48 weeks compared with −2.1% with placebo [2]. The most common adverse events were gastrointestinal [2]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Coskun T, et al. LY3437943, a novel triple glucagon, GIP, and GLP-1 receptor agonist for glycemic control and weight loss. Cell Metab. 2022.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35985340/"
+    },
+    {
+     "label": "Jastreboff AM, et al. Triple-hormone-receptor agonist retatrutide for obesity: a phase 2 trial. N Engl J Med. 2023;389:514-526.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37366315/"
+    }
+   ],
+   "stats": [
+    {
+     "value": "3",
+     "label": "Receptors engaged by one peptide"
+    },
+    {
+     "value": "338",
+     "label": "Phase 2 participants"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "tirzepatide-fda-approval-obstructive-sleep-apnea",
+   "title": "Tirzepatide becomes the first drug approved for obstructive sleep apnea with obesity",
+   "dek": "The FDA approval followed two 52-week Phase 3 trials published in the New England Journal of Medicine showing reductions in apnea-hypopnea events.",
+   "date": "2026-12-18",
+   "topic": "regulatory",
+   "compounds": [
+    "tirzepatide"
+   ],
+   "keyFindings": [
+    "The FDA approved tirzepatide on December 20, 2024 for moderate to severe obstructive sleep apnea in adults with obesity [1].",
+    "The approval rested on two randomized trials in 469 adults without type 2 diabetes [1][2].",
+    "Apnea-hypopnea index fell by about 25 to 29 events per hour with tirzepatide versus about 5 with placebo [2]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "A first for the condition"
+    },
+    {
+     "t": "p",
+     "text": "On December 20, 2024, the FDA approved tirzepatide for moderate to severe obstructive sleep apnea (OSA) in adults with obesity, alongside a reduced-calorie diet and increased physical activity. The agency described it as the first drug treatment option for certain patients with OSA [1]."
+    },
+    {
+     "t": "h2",
+     "text": "The SURMOUNT-OSA evidence"
+    },
+    {
+     "t": "p",
+     "text": "The approval was based on two 52-week, double-blind, placebo-controlled trials in 469 adults without type 2 diabetes. One trial enrolled people not using positive airway pressure (PAP) therapy and the other enrolled people using PAP [1]."
+    },
+    {
+     "t": "p",
+     "text": "Results published by Malhotra and colleagues in the New England Journal of Medicine showed mean reductions in the apnea-hypopnea index of about 25 events per hour in the first trial and 29 in the second, compared with about 5 events per hour with placebo [2]."
+    },
+    {
+     "t": "h2",
+     "text": "Road to approval"
+    },
+    {
+     "t": "timeline",
+     "steps": [
+      {
+       "label": "SURMOUNT-OSA results published",
+       "date": "Jun 2024",
+       "done": true
+      },
+      {
+       "label": "FDA approval for OSA with obesity",
+       "date": "Dec 20, 2024",
+       "done": true
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "U.S. Food and Drug Administration. FDA approves first medication for obstructive sleep apnea. Dec 20, 2024.",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-medication-obstructive-sleep-apnea"
+    },
+    {
+     "label": "Malhotra A, et al. Tirzepatide for the treatment of obstructive sleep apnea and obesity. N Engl J Med. 2024.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/38912654/"
+    }
+   ],
+   "badge": "FDA Approval",
+   "stats": [
+    {
+     "value": "469",
+     "label": "Adults across two Phase 3 trials"
+    },
+    {
+     "value": "52 wks",
+     "label": "Trial duration"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "tirzepatide-surmount-1-phase-3-obesity-nejm",
+   "title": "SURMOUNT-1 revisited: the 72-week trial behind tirzepatide’s obesity research program",
+   "dek": "The New England Journal of Medicine trial of 2,539 adults established the dual GIP and GLP-1 agonist as a benchmark in obesity research.",
+   "date": "2026-12-18",
+   "topic": "clinical",
+   "compounds": [
+    "tirzepatide"
+   ],
+   "keyFindings": [
+    "SURMOUNT-1 randomized 2,539 adults with obesity or overweight without diabetes [1].",
+    "Mean body-weight change ranged from −15.0% to −20.9% across dose arms versus −3.1% with placebo at 72 weeks [1].",
+    "The most common adverse events were gastrointestinal and mostly mild to moderate [1]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "The trial"
+    },
+    {
+     "t": "p",
+     "text": "Tirzepatide is a single peptide that activates both GIP and GLP-1 receptors. SURMOUNT-1, published by Jastreboff and colleagues in 2022, randomized 2,539 adults with obesity, or with overweight and at least one weight-related condition, and without diabetes, to one of three tirzepatide dose arms or placebo for 72 weeks [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Results"
+    },
+    {
+     "t": "p",
+     "text": "Mean percent change in body weight was −15.0%, −19.5% and −20.9% across the three dose arms, compared with −3.1% with placebo [1]. A summary from the American College of Cardiology describes the trial design and endpoints [2]."
+    },
+    {
+     "t": "p",
+     "text": "Gastrointestinal events, mainly nausea, diarrhea and constipation, were the most common adverse events and were mostly mild to moderate [1]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Jastreboff AM, et al. Tirzepatide once weekly for the treatment of obesity. N Engl J Med. 2022;387:205-216.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/35658024/"
+    },
+    {
+     "label": "American College of Cardiology. SURMOUNT-1 trial summary.",
+     "url": "https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2022/08/04/15/32/SURMOUNT-1"
+    }
+   ],
+   "stats": [
+    {
+     "value": "2,539",
+     "label": "Adults randomized"
+    },
+    {
+     "value": "72 wks",
+     "label": "Trial duration"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "tirzepatide-summit-trial-hfpef-obesity",
+   "title": "SUMMIT trial: tirzepatide lowers heart-failure events in HFpEF with obesity",
+   "dek": "In 731 adults with heart failure with preserved ejection fraction and obesity, tirzepatide reduced the composite of cardiovascular death or worsening heart failure versus placebo.",
+   "date": "2026-12-18",
+   "topic": "clinical",
+   "compounds": [
+    "tirzepatide"
+   ],
+   "keyFindings": [
+    "SUMMIT randomized 731 adults with HFpEF and obesity, with a median follow-up of 104 weeks [1].",
+    "The composite of cardiovascular death or worsening heart failure occurred in 9.9% with tirzepatide versus 15.3% with placebo (hazard ratio 0.62) [1].",
+    "Health-status scores (KCCQ-CSS) improved by 19.5 points versus 12.7 with placebo [1]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "Study design"
+    },
+    {
+     "t": "p",
+     "text": "Heart failure with preserved ejection fraction (HFpEF) is closely linked with obesity. SUMMIT, led by Packer and colleagues, randomized 731 adults with HFpEF and obesity to once-weekly tirzepatide or placebo, with a median follow-up of 104 weeks [1][2]."
+    },
+    {
+     "t": "h2",
+     "text": "Results"
+    },
+    {
+     "t": "p",
+     "text": "The primary composite of cardiovascular death or a worsening heart-failure event occurred in 9.9% of the tirzepatide group and 15.3% of the placebo group, a hazard ratio of 0.62. Worsening heart-failure events drove the difference, at 8.0% versus 14.2% [1]."
+    },
+    {
+     "t": "p",
+     "text": "The second primary endpoint, the Kansas City Cardiomyopathy Questionnaire clinical summary score, improved by 19.5 points with tirzepatide versus 12.7 with placebo at 52 weeks [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Context"
+    },
+    {
+     "t": "p",
+     "text": "Results were published in the New England Journal of Medicine in November 2024, with follow-up analyses, including the interplay with chronic kidney disease, published in 2025 [1]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "American College of Cardiology. SUMMIT trial summary (Packer M, et al. N Engl J Med. 2024).",
+     "url": "https://www.acc.org/latest-in-cardiology/clinical-trials/2024/11/15/15/13/summit"
+    },
+    {
+     "label": "ClinicalTrials.gov. NCT04847557 (SUMMIT).",
+     "url": "https://clinicaltrials.gov/study/NCT04847557"
+    }
+   ],
+   "badge": "Phase 3",
+   "stats": [
+    {
+     "value": "731",
+     "label": "Adults randomized"
+    },
+    {
+     "value": "HR 0.62",
+     "label": "Primary composite endpoint"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "thymosin-alpha-1-approved-35-countries-review",
+   "title": "Thymosin α1: the 28-amino-acid thymic peptide approved in more than 35 countries",
+   "dek": "A comprehensive review in the World Journal of Virology traces thymosin α1 from its isolation in the 1970s to its regulatory approvals and current research areas.",
+   "date": "2026-12-18",
+   "topic": "regulatory",
+   "compounds": [
+    "thymosin-alpha-1"
+   ],
+   "keyFindings": [
+    "Thymosin α1 is a 28-amino-acid peptide first isolated from thymus tissue in the 1970s [1].",
+    "Its synthetic form, thymalfasin, is approved in more than 35 countries [1].",
+    "Research areas include viral hepatitis, sepsis, vaccine response and oncology support [1][2]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "From thymus extract to approved peptide"
+    },
+    {
+     "t": "p",
+     "text": "Thymosin α1 was isolated from a thymus extract known as thymosin fraction 5 and characterized as a 28-amino-acid peptide. The 2020 review by Dominari and colleagues follows its development from those early biochemical studies to a synthetic version, thymalfasin, that is approved in more than 35 countries, chiefly for chronic hepatitis B and C and as an immune enhancer [1]."
+    },
+    {
+     "t": "h2",
+     "text": "How it is thought to work"
+    },
+    {
+     "t": "p",
+     "text": "The review describes thymosin α1 as an agonist of Toll-like receptors 2 and 9 on myeloid and dendritic cells, with downstream effects on cytokines such as IL-2, IL-12 and interferons, and on the maturation of CD4+ and CD8+ T cells [1]. A 2023 review focused on viral infectious diseases summarizes the same pathway in more detail [2]."
+    },
+    {
+     "t": "h2",
+     "text": "Active research areas"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Chronic viral hepatitis, the original approved use [1].",
+      "Sepsis and critical-care immunology [1].",
+      "Vaccine response in older or immunocompromised populations [1][2].",
+      "Supportive research in oncology settings [1]."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Dominari A, et al. Thymosin alpha 1: a comprehensive review of the literature. World J Virol. 2020;9(5):67-78.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7747025/"
+    },
+    {
+     "label": "Thymosin α1 and its role in viral infectious diseases: the mechanism and clinical application. 2023.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37110771/"
+    }
+   ],
+   "badge": "Approved (35+ countries)",
+   "stats": [
+    {
+     "value": "28",
+     "label": "Amino acids"
+    },
+    {
+     "value": "35+",
+     "label": "Countries with approval"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "thymosin-alpha-1-immune-regulation-dendritic-cells",
+   "title": "Thymosin α1 as an immune regulator: the dendritic-cell research behind the peptide",
+   "dek": "Work summarized in the Annals of the New York Academy of Sciences frames thymosin α1 as a regulator of both immune activation and tolerance.",
+   "date": "2026-12-18",
+   "topic": "mechanisms",
+   "compounds": [
+    "thymosin-alpha-1"
+   ],
+   "keyFindings": [
+    "Thymosin α1 signals through Toll-like receptors on dendritic cells [1][2].",
+    "Research describes a dual role, supporting immune activation while also engaging tolerance pathways [1].",
+    "Mechanistic findings help explain its study across infection and vaccine models [3]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "Activation and tolerance"
+    },
+    {
+     "t": "p",
+     "text": "Romani and colleagues described thymosin α1 in 2007 as an endogenous regulator of inflammation, immunity and tolerance. Their work in dendritic cells showed that the peptide engages Toll-like receptor signaling and the enzyme indoleamine 2,3-dioxygenase, a pathway associated with immune tolerance [1]."
+    },
+    {
+     "t": "p",
+     "text": "That dual profile, priming responses to pathogens while limiting excessive inflammation, is a recurring theme in later reviews [2]."
+    },
+    {
+     "t": "h2",
+     "text": "From mechanism to research applications"
+    },
+    {
+     "t": "p",
+     "text": "A 2023 review of viral infectious diseases connects these signaling findings to research on hepatitis, influenza vaccine response and other infection models [3]. The 2020 literature review by Dominari and colleagues lists cytokine changes associated with thymosin α1, including IL-2, IL-10, IL-12 and interferons [2]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Romani L, et al. Thymosin alpha1: an endogenous regulator of inflammation, immunity, and tolerance. Ann N Y Acad Sci. 2007.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/17495242/"
+    },
+    {
+     "label": "Dominari A, et al. Thymosin alpha 1: a comprehensive review of the literature. World J Virol. 2020.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7747025/"
+    },
+    {
+     "label": "Thymosin α1 and its role in viral infectious diseases: the mechanism and clinical application. 2023.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/37110771/"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "elamipretide-ss-31-fda-accelerated-approval-barth-syndrome",
+   "title": "FDA grants accelerated approval to elamipretide (SS-31), the first treatment for Barth syndrome",
+   "dek": "The September 2025 decision makes the mitochondria-targeted tetrapeptide the first approved therapy for the rare mitochondrial disease.",
+   "date": "2026-12-18",
+   "topic": "regulatory",
+   "compounds": [
+    "ss-31"
+   ],
+   "keyFindings": [
+    "The FDA granted accelerated approval on September 19, 2025 for patients with Barth syndrome weighing at least 30 kg [1].",
+    "Approval was based on improvement in knee-extensor muscle strength, a surrogate endpoint [1].",
+    "In a natural-history comparison, treated patients walked 79.7 m further on the 6-minute walk test at week 64 [2]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "A first for a rare mitochondrial disease"
+    },
+    {
+     "t": "p",
+     "text": "Barth syndrome is a rare, life-threatening mitochondrial disease that mainly affects males. On September 19, 2025, the FDA granted accelerated approval to elamipretide, also known in the research literature as SS-31, for patients with Barth syndrome weighing at least 30 kg. The agency described it as the first treatment for the condition [1]."
+    },
+    {
+     "t": "h2",
+     "text": "The evidence behind the decision"
+    },
+    {
+     "t": "p",
+     "text": "Accelerated approval allows a decision based on a surrogate endpoint that is reasonably likely to predict benefit. Here the endpoint was improved strength in the muscle that straightens the leg at the knee. The sponsor must run a randomized, double-blind, placebo-controlled trial after approval to confirm benefit [1]."
+    },
+    {
+     "t": "p",
+     "text": "Supporting data include a natural-history comparison published in the Orphanet Journal of Rare Diseases, in which 8 treated patients were compared with 19 untreated controls. The treated group walked 79.7 m further on the 6-minute walk test at week 64 and 91.0 m further at week 76 [2]."
+    },
+    {
+     "t": "h2",
+     "text": "Road to approval"
+    },
+    {
+     "t": "timeline",
+     "steps": [
+      {
+       "label": "Natural-history comparison published",
+       "date": "Sep 2022",
+       "done": true
+      },
+      {
+       "label": "FDA accelerated approval",
+       "date": "Sep 19, 2025",
+       "done": true
+      },
+      {
+       "label": "Confirmatory randomized trial",
+       "date": "Required",
+       "done": false
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "U.S. Food and Drug Administration. FDA grants accelerated approval for first treatment for Barth syndrome. Sep 19, 2025.",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-first-treatment-barth-syndrome"
+    },
+    {
+     "label": "Hornby B, et al. Natural history comparison study to assess the efficacy of elamipretide in patients with Barth syndrome. Orphanet J Rare Dis. 2022;17:336.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9438322/"
+    }
+   ],
+   "badge": "FDA Approval",
+   "stats": [
+    {
+     "value": "Sep 2025",
+     "label": "Accelerated approval"
+    },
+    {
+     "value": "+79.7 m",
+     "label": "6-min walk vs natural history, week 64"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "ss-31-cardiolipin-mitochondrial-bioenergetics",
+   "title": "How SS-31 targets cardiolipin to protect mitochondrial structure",
+   "dek": "A review in the British Journal of Pharmacology describes the mechanism that took the tetrapeptide from the laboratory to the clinic.",
+   "date": "2026-12-18",
+   "topic": "mechanisms",
+   "compounds": [
+    "ss-31"
+   ],
+   "keyFindings": [
+    "SS-31 concentrates at the inner mitochondrial membrane [1].",
+    "It interacts with cardiolipin, a phospholipid that organizes the electron transport chain [1].",
+    "Biophysical work shows the peptide modulates membrane surface electrostatics [2]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "A peptide that finds the mitochondria"
+    },
+    {
+     "t": "p",
+     "text": "SS-31 is a small, water-soluble tetrapeptide that crosses cell membranes and accumulates at the inner mitochondrial membrane. In his 2014 review, Szeto describes it as a first-in-class cardiolipin-protective compound [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Why cardiolipin matters"
+    },
+    {
+     "t": "p",
+     "text": "Cardiolipin is a phospholipid found almost exclusively in the inner mitochondrial membrane, where it shapes the folds called cristae and helps hold the respiratory complexes together. When cardiolipin is oxidized, electron transport becomes less efficient and produces more reactive oxygen species. The review summarizes preclinical evidence that SS-31 binds cardiolipin, preserves cristae structure and supports ATP production in models of ischemia-reperfusion injury, heart failure and muscle atrophy [1]."
+    },
+    {
+     "t": "p",
+     "text": "Later biophysical studies found that SS-31 binds lipid bilayers and alters their surface electrostatics, adding detail to how the peptide may stabilize the membrane environment [2]."
+    },
+    {
+     "t": "h2",
+     "text": "From mechanism to approval"
+    },
+    {
+     "t": "p",
+     "text": "This mechanism underpinned clinical development in Barth syndrome, a disease caused by defects in cardiolipin remodeling, which led to the FDA accelerated approval of elamipretide in September 2025 [3]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Szeto HH. First-in-class cardiolipin-protective compound as a therapeutic agent to restore mitochondrial bioenergetics. Br J Pharmacol. 2014;171:2029-2050.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3976620/"
+    },
+    {
+     "label": "Mitchell W, et al. The mitochondria-targeted peptide SS-31 binds lipid bilayers and modulates surface electrostatics as a key component of its mechanism of action. J Biol Chem. 2020.",
+     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7247319/"
+    },
+    {
+     "label": "U.S. Food and Drug Administration. FDA grants accelerated approval for first treatment for Barth syndrome. 2025.",
+     "url": "https://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-first-treatment-barth-syndrome"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "mots-c-mitochondrial-peptide-metabolic-homeostasis",
+   "title": "MOTS-c: the mitochondria-encoded peptide that links metabolism to the nucleus",
+   "dek": "Two Cell Metabolism papers identified MOTS-c, traced its action to skeletal muscle and showed it can move into the nucleus under metabolic stress.",
+   "date": "2026-12-18",
+   "topic": "mechanisms",
+   "compounds": [
+    "mots-c"
+   ],
+   "keyFindings": [
+    "MOTS-c is a 16-amino-acid peptide encoded in mitochondrial DNA [1].",
+    "In mice it targeted skeletal muscle and was associated with AMPK activation [1].",
+    "Under metabolic stress, MOTS-c moved into the nucleus and regulated antioxidant-response genes [2]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "A peptide hidden in mitochondrial DNA"
+    },
+    {
+     "t": "p",
+     "text": "In 2015, Lee and colleagues reported that a short open reading frame within the mitochondrial 12S rRNA gene encodes a 16-amino-acid peptide they named MOTS-c. Its main target tissue in their studies was skeletal muscle, where it inhibited the folate cycle, leading to accumulation of the metabolite AICAR and activation of AMPK, a central energy sensor [1]."
+    },
+    {
+     "t": "p",
+     "text": "In mouse models, MOTS-c treatment was associated with protection against diet-induced obesity and age-associated insulin resistance [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Signaling from mitochondria to the nucleus"
+    },
+    {
+     "t": "p",
+     "text": "A 2018 follow-up by Kim and colleagues found that under metabolic stress, such as glucose restriction or oxidative stress, MOTS-c moves from the cytoplasm into the nucleus in an AMPK-dependent manner. There it binds chromatin and regulates genes with antioxidant response elements, working with the transcription factor NRF2 [2]."
+    },
+    {
+     "t": "p",
+     "text": "Together the papers position MOTS-c as a messenger through which mitochondria communicate metabolic status to the nuclear genome, a concept known as retrograde signaling [1][2]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Lee C, et al. The mitochondrial-derived peptide MOTS-c promotes metabolic homeostasis and reduces obesity and insulin resistance. Cell Metab. 2015;21(3):443-454.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25738459/"
+    },
+    {
+     "label": "Kim KH, et al. The mitochondrial-encoded peptide MOTS-c translocates to the nucleus to regulate nuclear gene expression in response to metabolic stress. Cell Metab. 2018.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6185997/"
+    }
+   ],
+   "stats": [
+    {
+     "value": "16",
+     "label": "Amino acids"
+    },
+    {
+     "value": "12S rRNA",
+     "label": "Mitochondrial gene encoding MOTS-c"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "mots-c-exercise-induced-regulator-muscle-ageing",
+   "title": "MOTS-c rises with exercise and supports physical capacity in aged mice, Nature Communications study finds",
+   "dek": "Researchers at the University of Southern California reported that the mitochondrial peptide is induced by exercise in humans and improved physical performance in older mice.",
+   "date": "2026-12-18",
+   "topic": "mechanisms",
+   "compounds": [
+    "mots-c"
+   ],
+   "keyFindings": [
+    "Endogenous MOTS-c levels increased in human skeletal muscle and circulation after exercise [1].",
+    "Treatment initiated late in life improved physical capacity in aged mice [1].",
+    "The findings extend earlier work identifying skeletal muscle as MOTS-c’s main target tissue [2]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "An exercise-responsive peptide"
+    },
+    {
+     "t": "p",
+     "text": "Reynolds and colleagues measured MOTS-c in healthy volunteers before, during and after a bout of exercise. Levels rose in skeletal muscle and in circulation in response to exercise, suggesting MOTS-c behaves as an exercise-induced signal [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Effects in ageing models"
+    },
+    {
+     "t": "p",
+     "text": "In mice, the team tested MOTS-c across ages. Treatment improved running performance in young, middle-aged and old animals, and an intermittent treatment schedule started late in life improved physical capacity measures in aged mice. In cultured muscle cells, MOTS-c supported adaptation to metabolic stress [1]."
+    },
+    {
+     "t": "h2",
+     "text": "How it fits the field"
+    },
+    {
+     "t": "p",
+     "text": "The study builds on the 2015 discovery that MOTS-c targets skeletal muscle and acts through AMPK-linked metabolic pathways [2]. Researchers describe the peptide as a candidate link between mitochondrial signaling, exercise and age-related decline in physical function."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Reynolds JC, et al. MOTS-c is an exercise-induced mitochondrial-encoded regulator of age-dependent physical decline and muscle homeostasis. Nat Commun. 2021;12:470.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7817689/"
+    },
+    {
+     "label": "Lee C, et al. The mitochondrial-derived peptide MOTS-c promotes metabolic homeostasis and reduces obesity and insulin resistance. Cell Metab. 2015.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/25738459/"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "bpc-157-tendon-healing-fibroblast-research",
+   "title": "BPC-157 and tendon fibroblasts: what the Journal of Applied Physiology study found",
+   "dek": "Laboratory work on rat Achilles tendon explants linked the pentadecapeptide to tendon cell outgrowth, survival and migration through the FAK-paxillin pathway.",
+   "date": "2026-12-18",
+   "topic": "mechanisms",
+   "compounds": [
+    "bpc-157"
+   ],
+   "keyFindings": [
+    "BPC-157 increased outgrowth of cells from rat Achilles tendon explants [1].",
+    "It improved tendon fibroblast survival under oxidative stress and increased cell migration [1].",
+    "The effects were associated with activation of the FAK-paxillin signaling pathway [1]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "The research question"
+    },
+    {
+     "t": "p",
+     "text": "BPC-157 is a 15-amino-acid peptide derived from a protein found in gastric juice. Earlier rodent studies had reported faster healing of transected tendons, and Chang and colleagues set out to identify the cellular mechanisms behind that observation [1]."
+    },
+    {
+     "t": "h2",
+     "text": "What the study found"
+    },
+    {
+     "t": "p",
+     "text": "Using rat Achilles tendon explants and cultured tendon fibroblasts, the researchers found that BPC-157 increased the outgrowth of cells from the explants, improved fibroblast survival under hydrogen peroxide stress and increased fibroblast migration. These effects were accompanied by dose-dependent activation of focal adhesion kinase (FAK) and paxillin, proteins that coordinate cell spreading and movement [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Wider context"
+    },
+    {
+     "t": "p",
+     "text": "A 2019 review in Cell and Tissue Research summarizes animal studies of BPC-157 in tendon, ligament and muscle models and notes that controlled human studies are needed to establish relevance outside the laboratory [2]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Chang CH, et al. The promoting effect of pentadecapeptide BPC 157 on tendon healing involves tendon outgrowth, cell survival, and cell migration. J Appl Physiol. 2011;110(3):774-780.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/21030672/"
+    },
+    {
+     "label": "Gwyer D, Wragg NM, Wilson SL. Gastric pentadecapeptide body protection compound BPC 157 and its role in accelerating musculoskeletal soft tissue healing. Cell Tissue Res. 2019;377:153-159.",
+     "url": "https://link.springer.com/article/10.1007/s00441-019-03016-8"
+    }
+   ],
+   "stats": [
+    {
+     "value": "15",
+     "label": "Amino acids"
+    },
+    {
+     "value": "FAK-paxillin",
+     "label": "Pathway activated in tendon fibroblasts"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "bpc-157-angiogenesis-soft-tissue-preclinical-review",
+   "title": "BPC-157 and angiogenesis: reviewing two decades of preclinical soft-tissue research",
+   "dek": "Reviews in Current Pharmaceutical Design and Cell and Tissue Research summarize how the pentadecapeptide has been studied in blood-vessel formation and musculoskeletal healing models.",
+   "date": "2026-12-18",
+   "topic": "mechanisms",
+   "compounds": [
+    "bpc-157"
+   ],
+   "keyFindings": [
+    "Preclinical studies associate BPC-157 with angiogenesis in muscle and tendon healing models [2].",
+    "Reviews describe interactions with growth-factor and nitric-oxide signaling [1].",
+    "Authors consistently note that the evidence base is preclinical [3]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "Angiogenesis as a research focus"
+    },
+    {
+     "t": "p",
+     "text": "New blood-vessel formation, or angiogenesis, is a key step in repairing soft tissue. A 2018 review by Seiwerth and colleagues compares BPC-157 with standard angiogenic growth factors across gastrointestinal, tendon, ligament, muscle and bone models, and discusses its interaction with the VEGF and nitric-oxide systems [1]."
+    },
+    {
+     "t": "p",
+     "text": "An earlier study specifically examined BPC-157 and angiogenesis in muscle and tendon healing in rats, reporting changes in vessel formation during the healing period [2]."
+    },
+    {
+     "t": "h2",
+     "text": "Reading the evidence"
+    },
+    {
+     "t": "p",
+     "text": "The 2019 review by Gwyer and colleagues brings together the musculoskeletal findings. It concludes that results in animal models are consistent but that human data are lacking, and it calls for controlled clinical studies [3]."
+    },
+    {
+     "t": "list",
+     "items": [
+      "Models studied: rat tendon, ligament, muscle and bone injuries [1][3].",
+      "Proposed mechanisms: angiogenesis, growth-factor signaling, cell migration [1][2].",
+      "Status: preclinical research [3]."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Seiwerth S, et al. BPC 157 and standard angiogenic growth factors: gastrointestinal tract healing, lessons from tendon, ligament, muscle and bone healing. Curr Pharm Des. 2018.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29998800/"
+    },
+    {
+     "label": "Modulatory effect of gastric pentadecapeptide BPC 157 on angiogenesis in muscle and tendon healing.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/20388964/"
+    },
+    {
+     "label": "Gwyer D, Wragg NM, Wilson SL. Gastric pentadecapeptide BPC 157 and its role in accelerating musculoskeletal soft tissue healing. Cell Tissue Res. 2019.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30915550/"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "thymosin-beta-4-cardiac-repair-nature-study",
+   "title": "Thymosin β4 and cardiac repair: the Nature study behind TB-500 research",
+   "dek": "A 2004 Nature paper showed that thymosin β4, the parent protein of the TB-500 fragment, activated integrin-linked kinase and supported cardiac cell survival in mice.",
+   "date": "2026-12-18",
+   "topic": "mechanisms",
+   "compounds": [
+    "tb-500"
+   ],
+   "keyFindings": [
+    "Thymosin β4 promoted migration of embryonic heart cells and survival of cardiomyocytes [1].",
+    "The effects ran through integrin-linked kinase (ILK) and Akt signaling [1].",
+    "In mice after coronary ligation, treatment was associated with improved cardiac function [1]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "From actin to the heart"
+    },
+    {
+     "t": "p",
+     "text": "Thymosin β4 is a 43-amino-acid protein best known for binding actin, the building block of the cell skeleton. TB-500 is a synthetic peptide based on its actin-binding region, so research on the full protein forms the scientific background for the fragment [2]."
+    },
+    {
+     "t": "h2",
+     "text": "The 2004 Nature study"
+    },
+    {
+     "t": "p",
+     "text": "Bock-Marquette and colleagues found that thymosin β4 promoted the migration of embryonic heart cells and the survival of cardiomyocytes in culture. These effects depended on integrin-linked kinase and downstream Akt signaling, pathways that help cells survive stress [1]."
+    },
+    {
+     "t": "p",
+     "text": "In mice with experimentally induced heart injury, treatment with thymosin β4 was associated with better cardiac function and preserved heart muscle [1]."
+    },
+    {
+     "t": "h2",
+     "text": "What came next"
+    },
+    {
+     "t": "p",
+     "text": "The study prompted a decade of work on thymosin β4 in cardiac, corneal and skin repair models, summarized in a 2012 review in Expert Opinion on Biological Therapy [2]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Bock-Marquette I, et al. Thymosin β4 activates integrin-linked kinase and promotes cardiac cell migration, survival and cardiac repair. Nature. 2004;432:466-472.",
+     "url": "https://www.nature.com/articles/nature03000"
+    },
+    {
+     "label": "Goldstein AL, et al. Thymosin β4: a multi-functional regenerative peptide. Basic properties and clinical applications. Expert Opin Biol Ther. 2012;12(1):37-51.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22074294/"
+    }
+   ],
+   "stats": [
+    {
+     "value": "43",
+     "label": "Amino acids in thymosin β4"
+    },
+    {
+     "value": "ILK / Akt",
+     "label": "Survival pathway activated"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "thymosin-beta-4-regenerative-peptide-dermal-healing",
+   "title": "Thymosin β4 as a regenerative peptide: from animal wound models to Phase 2 trials",
+   "dek": "Reviews in Expert Opinion on Biological Therapy and the Annals of the New York Academy of Sciences summarize the dermal-healing research on thymosin β4.",
+   "date": "2026-12-18",
+   "topic": "clinical",
+   "compounds": [
+    "tb-500"
+   ],
+   "keyFindings": [
+    "Thymosin β4 accelerated dermal healing in multiple preclinical animal models [2].",
+    "Phase 2 studies examined it in skin, corneal and other repair settings [1][2].",
+    "Its activity is linked to cell migration, angiogenesis and reduced inflammation [1]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "A multi-functional repair protein"
+    },
+    {
+     "t": "p",
+     "text": "Goldstein and colleagues describe thymosin β4 as a multi-functional regenerative peptide that promotes cell migration, blood-vessel formation and survival while reducing inflammation and scarring. These properties have made it a candidate for research in skin, eye and heart repair [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Dermal healing research"
+    },
+    {
+     "t": "p",
+     "text": "Treadwell and colleagues reviewed the evidence that thymosin β4 accelerates the rate of dermal healing in preclinical animal models and summarized early clinical studies in patients with slow-healing wounds [2]."
+    },
+    {
+     "t": "p",
+     "text": "The two reviews together describe a development path that moved from cell biology to animal models and then to Phase 2 clinical studies [1][2]."
+    },
+    {
+     "t": "h2",
+     "text": "Relevance to TB-500 research"
+    },
+    {
+     "t": "p",
+     "text": "TB-500 is a synthetic peptide based on the actin-binding region of thymosin β4. Research on the full-length protein provides the main published context for studies of the fragment [1]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Goldstein AL, et al. Thymosin β4: a multi-functional regenerative peptide. Expert Opin Biol Ther. 2012;12(1):37-51.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/22074294/"
+    },
+    {
+     "label": "Treadwell T, et al. The regenerative peptide thymosin β4 accelerates the rate of dermal healing in preclinical animal models and in patients. Ann N Y Acad Sci. 2012.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23050815/"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "kpv-tripeptide-pept1-intestinal-inflammation",
+   "title": "KPV tripeptide reduces intestinal inflammation in mouse colitis models via the PepT1 transporter",
+   "dek": "A Gastroenterology study showed the alpha-MSH-derived tripeptide enters intestinal cells through PepT1 and dampens NF-κB and MAP kinase signaling.",
+   "date": "2026-12-18",
+   "topic": "mechanisms",
+   "compounds": [
+    "kpv"
+   ],
+   "keyFindings": [
+    "KPV (Lys-Pro-Val) is the C-terminal tripeptide of alpha-melanocyte-stimulating hormone [1].",
+    "It enters intestinal epithelial and immune cells through the peptide transporter PepT1 [1].",
+    "In DSS and TNBS colitis models, KPV reduced neutrophil activity markers by about 50% and 30% [1]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "A tripeptide with a transporter"
+    },
+    {
+     "t": "p",
+     "text": "KPV is the final three amino acids of alpha-melanocyte-stimulating hormone (alpha-MSH), a peptide with known anti-inflammatory activity. Dalmasso and colleagues asked how such a small fragment could act on intestinal cells and found that it is carried into them by PepT1, a peptide transporter whose expression rises in the inflamed colon [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Cell and animal findings"
+    },
+    {
+     "t": "p",
+     "text": "In intestinal epithelial cells and T cells, nanomolar KPV reduced NF-κB activation and MAP kinase signaling, and lowered production of pro-inflammatory cytokines such as IL-8. Blocking PepT1 with a competing peptide reversed the effect, while melanocortin-receptor signaling did not appear to be involved [1]."
+    },
+    {
+     "t": "p",
+     "text": "In mice with chemically induced colitis, KPV in drinking water reduced colonic myeloperoxidase, a marker of neutrophil infiltration, by about 50% in the DSS model and about 30% in the TNBS model. It also limited body-weight decline and colon shortening [1]."
+    },
+    {
+     "t": "h2",
+     "text": "What came next"
+    },
+    {
+     "t": "p",
+     "text": "The same research group later developed targeted nanoparticle carriers to deliver KPV to the colon, covered in a separate Journal briefing [2]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Dalmasso G, et al. PepT1-mediated tripeptide KPV uptake reduces intestinal inflammation. Gastroenterology. 2008;134(1):166-178.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2431115/"
+    },
+    {
+     "label": "Xiao B, et al. Orally targeted delivery of tripeptide KPV via hyaluronic acid-functionalized nanoparticles efficiently alleviates ulcerative colitis. Mol Ther. 2017;25(7):1628-1640.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5498804/"
+    }
+   ],
+   "stats": [
+    {
+     "value": "3",
+     "label": "Amino acids (Lys-Pro-Val)"
+    },
+    {
+     "value": "~50%",
+     "label": "Lower myeloperoxidase, DSS model"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "kpv-hyaluronic-acid-nanoparticles-colon-targeted-delivery",
+   "title": "Colon-targeted nanoparticles carry KPV to inflamed tissue in Molecular Therapy study",
+   "dek": "Researchers packaged the tripeptide in hyaluronic-acid-coated nanoparticles that release in the colon and target CD44 on inflamed cells.",
+   "date": "2026-12-18",
+   "topic": "analytical",
+   "compounds": [
+    "kpv"
+   ],
+   "keyFindings": [
+    "KPV was loaded into PLGA nanoparticles about 272 nm across, coated with chitosan and hyaluronic acid [1].",
+    "Hyaluronic acid targets CD44, which is overexpressed on colonic epithelial cells and macrophages in colitis [1].",
+    "A pH-responsive hydrogel released the particles in the colon of mice [1]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "The delivery problem"
+    },
+    {
+     "t": "p",
+     "text": "Small peptides are easily degraded in the upper digestive tract and can be diluted before reaching the colon. Building on earlier work showing that KPV reduces intestinal inflammation through the PepT1 transporter [2], Xiao and colleagues designed a carrier to deliver the tripeptide directly to inflamed colonic tissue [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Particle design"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Core: biodegradable PLGA nanoparticles loaded with KPV, about 272 nm in diameter [1].",
+      "Coating: chitosan, then hyaluronic acid to bind CD44 on inflamed cells [1].",
+      "Vehicle: a chitosan and alginate hydrogel that collapses at colonic pH, releasing the particles [1]."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "Findings"
+    },
+    {
+     "t": "p",
+     "text": "Hyaluronic-acid-functionalized particles were taken up more readily by colonic epithelial cells and macrophages than uncoated particles, supported wound closure in epithelial monolayers and reduced TNF-α expression. In a DSS colitis mouse model, they reduced body-weight decline and colon damage more than non-targeted KPV particles [1]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Xiao B, et al. Orally targeted delivery of tripeptide KPV via hyaluronic acid-functionalized nanoparticles efficiently alleviates ulcerative colitis. Mol Ther. 2017;25(7):1628-1640.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5498804/"
+    },
+    {
+     "label": "Dalmasso G, et al. PepT1-mediated tripeptide KPV uptake reduces intestinal inflammation. Gastroenterology. 2008.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2431115/"
+    }
+   ],
+   "stats": [
+    {
+     "value": "~272 nm",
+     "label": "Nanoparticle diameter"
+    },
+    {
+     "value": "CD44",
+     "label": "Receptor targeted by hyaluronic acid"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "selank-gabaergic-gene-expression-frontiers",
+   "title": "Selank and the GABA system: gene-expression study in Frontiers in Pharmacology",
+   "dek": "A rat study compared the tuftsin-derived heptapeptide with GABA and found overlapping effects on dozens of neurotransmission genes in the frontal cortex.",
+   "date": "2026-12-18",
+   "topic": "mechanisms",
+   "compounds": [
+    "selank"
+   ],
+   "keyFindings": [
+    "Selank is a synthetic analog of the immune peptide tuftsin, extended with Pro-Gly-Pro for stability [1].",
+    "One hour after administration, Selank changed expression of 29 of 77 neurotransmission genes measured in rat frontal cortex [1].",
+    "Changes after Selank and after GABA were strongly correlated at one hour (r = 0.86) [1]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "Background"
+    },
+    {
+     "t": "p",
+     "text": "Selank was developed at the Institute of Molecular Genetics of the Russian Academy of Sciences together with the Zakusov Institute of Pharmacology. It is built on tuftsin (Thr-Lys-Pro-Arg), a fragment of the immunoglobulin G heavy chain, extended with the tripeptide Pro-Gly-Pro to resist breakdown [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Study design"
+    },
+    {
+     "t": "p",
+     "text": "Volkova and colleagues gave rats a single intranasal administration of Selank, GABA or water and measured expression of 84 neurotransmission-related genes in the frontal cortex at one and three hours, using an RT-PCR array [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Findings"
+    },
+    {
+     "t": "p",
+     "text": "At one hour, Selank changed expression of 29 genes and GABA changed 41, with most changes being decreases. Selank- and GABA-induced changes were strongly correlated (r = 0.86). At three hours, most changes were increases, including large shifts in genes for GABA-A receptor subunits and the neuropeptide hypocretin [1]."
+    },
+    {
+     "t": "p",
+     "text": "The authors propose that Selank may act partly through allosteric modulation of GABAergic signaling. They note the study measured mRNA rather than protein and used pooled samples, so the results are a basis for further work [1]. Earlier behavioral research on tuftsin-family peptides under stress is summarized by Kozlovskaya and colleagues [2]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Volkova A, et al. Selank administration affects the expression of some genes involved in GABAergic neurotransmission. Front Pharmacol. 2016;7:31.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4757669/"
+    },
+    {
+     "label": "Kozlovskaya MM, et al. Selank and short peptides of the tuftsin family in the regulation of adaptive behavior in stress. Neurosci Behav Physiol. 2003.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/14969422/"
+    }
+   ],
+   "stats": [
+    {
+     "value": "7",
+     "label": "Amino acids"
+    },
+    {
+     "value": "r = 0.86",
+     "label": "Selank vs GABA gene changes, 1 h"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "selank-tuftsin-family-peptides-stress-adaptation",
+   "title": "Tuftsin-family peptides and stress adaptation: the research lineage of Selank",
+   "dek": "Russian neuropharmacology research traced how short peptides derived from the immune fragment tuftsin influence adaptive behavior in rodent stress models.",
+   "date": "2026-12-18",
+   "topic": "mechanisms",
+   "compounds": [
+    "selank"
+   ],
+   "keyFindings": [
+    "Selank belongs to a family of short peptides derived from tuftsin, a fragment of immunoglobulin G [1][2].",
+    "Rodent research has examined these peptides in models of adaptive behavior under stress [1].",
+    "Later molecular work links Selank to changes in GABAergic gene expression [2]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "From an immune fragment to a neuropeptide"
+    },
+    {
+     "t": "p",
+     "text": "Tuftsin is a four-amino-acid fragment of the immunoglobulin G heavy chain, first studied for its effects on immune cells. Researchers in Moscow found that extending tuftsin with the stabilizing tripeptide Pro-Gly-Pro produced Selank, a heptapeptide with activity in the central nervous system [2]."
+    },
+    {
+     "t": "h2",
+     "text": "Stress-behavior research"
+    },
+    {
+     "t": "p",
+     "text": "Kozlovskaya and colleagues reviewed studies of Selank and related tuftsin-family peptides in rodent models of stress, describing how these peptides influenced adaptive behavior in experimental settings [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Molecular follow-up"
+    },
+    {
+     "t": "p",
+     "text": "More recent work has looked for the molecular basis of those behavioral observations. A 2016 study in Frontiers in Pharmacology found that Selank changes expression of genes involved in GABAergic neurotransmission in the rat frontal cortex, in a pattern that overlaps with GABA itself [2]. Together, the studies outline a research path from peptide design to behavior to gene regulation."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Kozlovskaya MM, et al. Selank and short peptides of the tuftsin family in the regulation of adaptive behavior in stress. Neurosci Behav Physiol. 2003.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/14969422/"
+    },
+    {
+     "label": "Volkova A, et al. Selank administration affects the expression of some genes involved in GABAergic neurotransmission. Front Pharmacol. 2016;7:31.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4757669/"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "epitalon-telomere-length-human-cell-lines-biogerontology-2025",
+   "title": "Epitalon lengthens telomeres in human cell lines through two distinct pathways, 2025 study reports",
+   "dek": "A Biogerontology study found the tetrapeptide raised telomerase activity in normal human cells and engaged an alternative lengthening pathway in cancer cell lines.",
+   "date": "2026-12-18",
+   "topic": "mechanisms",
+   "compounds": [
+    "epithalon"
+   ],
+   "keyFindings": [
+    "In normal human fibroblasts and epithelial cells, three weeks of exposure increased telomere length [1].",
+    "Telomerase activity rose about fourfold in fibroblasts and about 26-fold in mammary epithelial cells [1].",
+    "In breast cancer cell lines, telomere changes ran through the alternative lengthening of telomeres (ALT) pathway instead [1]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "The question"
+    },
+    {
+     "t": "p",
+     "text": "Telomeres are protective caps on chromosome ends that shorten with each cell division. Epitalon (also written Epithalon) is a synthetic tetrapeptide, Ala-Glu-Asp-Gly, that earlier studies linked to telomerase activity [2]. A 2025 study by Al-dulaimi and colleagues revisited the question with current molecular methods [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Findings in normal cells"
+    },
+    {
+     "t": "p",
+     "text": "In normal human IBR.3 fibroblasts and mammary epithelial cells exposed for three weeks, telomere length increased. Telomerase activity, measured by the TRAP assay, rose about fourfold in fibroblasts and about 26-fold in epithelial cells compared with untreated cells [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Findings in cancer cell lines"
+    },
+    {
+     "t": "p",
+     "text": "In two breast cancer lines, telomere length also increased, but telomerase activity did not change significantly. Instead, markers of the alternative lengthening of telomeres (ALT) pathway rose, suggesting the peptide acts through different routes depending on cell type [1]."
+    },
+    {
+     "t": "p",
+     "text": "The authors note the work was done in two-dimensional cell culture and used average telomere-length measurements. Animal research on epitalon is covered in a separate Journal briefing [3]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Al-dulaimi S, et al. Epitalon increases telomere length in human cell lines through telomerase upregulation or ALT activity. Biogerontology. 2025;26:178.",
+     "url": "https://link.springer.com/article/10.1007/s10522-025-10315-x"
+    },
+    {
+     "label": "Khavinson VK, et al. Peptide promotes overcoming of the division limit in human somatic cell. Bull Exp Biol Med. 2004;137:503-506.",
+     "url": "https://link.springer.com/article/10.1023/B%3ABEBM.0000038164.49947.8c"
+    },
+    {
+     "label": "Anisimov VN, et al. Effect of Epitalon on biomarkers of aging, life span and spontaneous tumor incidence in female Swiss-derived SHR mice. Biogerontology. 2003;4:193-202.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/14501183/"
+    }
+   ],
+   "stats": [
+    {
+     "value": "~26x",
+     "label": "Telomerase activity, mammary epithelial cells"
+    },
+    {
+     "value": "4",
+     "label": "Amino acids (Ala-Glu-Asp-Gly)"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "epitalon-biomarkers-of-aging-mouse-lifespan-study",
+   "title": "Epitalon in ageing research: the mouse lifespan and cell-division studies",
+   "dek": "Studies in Biogerontology and the Bulletin of Experimental Biology and Medicine reported effects on biomarkers of ageing in mice and on the division limit of human fibroblasts.",
+   "date": "2026-12-18",
+   "topic": "mechanisms",
+   "compounds": [
+    "epithalon"
+   ],
+   "keyFindings": [
+    "In female SHR mice, lifespan of the longest-lived 10% rose from 709 to 803 days (+13.3%) [1].",
+    "Chromosome aberrations in bone marrow at 12 months were 17.1% lower than in controls [1].",
+    "In aging human fetal fibroblasts, telomere elongation was associated with 10 additional cell divisions [2]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "The mouse study"
+    },
+    {
+     "t": "p",
+     "text": "Anisimov and colleagues treated female outbred SHR mice with epitalon or saline from three months of age until natural death, with 54 animals per group. Treatment slowed the age-related decline of estrous function, a marker of reproductive ageing in mice [1]."
+    },
+    {
+     "t": "p",
+     "text": "Mean lifespan did not change, but the lifespan of the longest-lived 10% of animals rose from 709 to 803 days, an increase of 13.3%, and maximum lifespan rose by 12.3%. Bone-marrow chromosome aberrations at 12 months were 17.1% lower, and leukemia cases fell from six to one [1]."
+    },
+    {
+     "t": "h2",
+     "text": "The cell-division study"
+    },
+    {
+     "t": "p",
+     "text": "Khavinson and colleagues exposed aging human fetal fibroblasts that had lost proliferative capacity to epitalon. Telomeres lengthened, and the cells completed about 10 extra divisions, continuing to passage 44 compared with about passage 34 in controls [2]."
+    },
+    {
+     "t": "h2",
+     "text": "Reading the results together"
+    },
+    {
+     "t": "p",
+     "text": "These studies established the research interest in epitalon as a telomere-associated peptide. A 2025 study using current molecular methods has since added detail on the pathways involved [3]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Anisimov VN, et al. Effect of Epitalon on biomarkers of aging, life span and spontaneous tumor incidence in female Swiss-derived SHR mice. Biogerontology. 2003;4:193-202.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/14501183/"
+    },
+    {
+     "label": "Khavinson VK, et al. Peptide promotes overcoming of the division limit in human somatic cell. Bull Exp Biol Med. 2004;137:503-506.",
+     "url": "https://link.springer.com/article/10.1023/B%3ABEBM.0000038164.49947.8c"
+    },
+    {
+     "label": "Al-dulaimi S, et al. Epitalon increases telomere length in human cell lines through telomerase upregulation or ALT activity. Biogerontology. 2025.",
+     "url": "https://link.springer.com/article/10.1007/s10522-025-10315-x"
+    }
+   ],
+   "stats": [
+    {
+     "value": "+13.3%",
+     "label": "Lifespan, longest-lived 10% of mice"
+    },
+    {
+     "value": "+10",
+     "label": "Extra fibroblast divisions"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "glutathione-oral-randomized-controlled-trial-body-stores",
+   "title": "Six-month randomized trial finds oral glutathione raises body glutathione stores",
+   "dek": "A double-blind, placebo-controlled study in the European Journal of Nutrition measured glutathione in blood, red cells, lymphocytes and buccal cells.",
+   "date": "2026-12-18",
+   "topic": "clinical",
+   "compounds": [
+    "glutathione"
+   ],
+   "keyFindings": [
+    "54 non-smoking adults took part in a 6-month randomized, double-blind, placebo-controlled trial [1].",
+    "In the higher-intake group, glutathione rose 30% to 35% in blood compartments and 260% in buccal cells at 6 months [1].",
+    "Levels returned to baseline after a one-month washout [1]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "Why the question mattered"
+    },
+    {
+     "t": "p",
+     "text": "Glutathione is the most abundant non-protein thiol in cells and a central part of antioxidant defense [2]. Because it is a tripeptide, researchers had long questioned whether oral intake could raise glutathione levels in the body. Richie and colleagues designed a controlled trial to measure it directly [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Design"
+    },
+    {
+     "t": "p",
+     "text": "The six-month, randomized, double-blind, placebo-controlled trial enrolled 54 non-smoking adults, assigned to placebo or one of two intake levels. Glutathione was measured in whole blood, erythrocytes, plasma, lymphocytes and buccal cells at one, three and six months [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Findings"
+    },
+    {
+     "t": "p",
+     "text": "Glutathione rose in a dose- and time-dependent way. At six months, the higher-intake group showed increases of 30% to 35% in erythrocytes, plasma and lymphocytes and 260% in buccal cells. The ratio of oxidized to reduced glutathione in blood fell in both groups, and levels returned to baseline after a one-month washout [1]."
+    },
+    {
+     "t": "p",
+     "text": "The study was supported by a glutathione manufacturer, which supplied the study material [1]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Richie JP Jr, et al. Randomized controlled trial of oral glutathione supplementation on body stores of glutathione. Eur J Nutr. 2015;54:251-263.",
+     "url": "https://link.springer.com/10.1007/s00394-014-0706-z"
+    },
+    {
+     "label": "Forman HJ, Zhang H, Rinna A. Glutathione: overview of its protective roles, measurement, and biosynthesis. Mol Aspects Med. 2009;30(1-2):1-12.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2696075/"
+    }
+   ],
+   "badge": "Controlled trial",
+   "stats": [
+    {
+     "value": "54",
+     "label": "Adults randomized"
+    },
+    {
+     "value": "6 mo",
+     "label": "Trial duration"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "glutathione-biosynthesis-protective-roles-measurement",
+   "title": "Glutathione biochemistry: how cells make, use and measure the master tripeptide",
+   "dek": "Reviews in Molecular Aspects of Medicine and Biochimica et Biophysica Acta explain the two-step synthesis of glutathione and the methods researchers use to measure it.",
+   "date": "2026-12-18",
+   "topic": "analytical",
+   "compounds": [
+    "glutathione"
+   ],
+   "keyFindings": [
+    "Glutathione (γ-glutamyl-cysteinyl-glycine) is the most abundant non-protein thiol in cells [1].",
+    "It is synthesized in two ATP-dependent steps, with glutamate-cysteine ligase as the rate-limiting enzyme [2].",
+    "Accurate measurement depends on preventing oxidation during sample handling [1]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "Structure and roles"
+    },
+    {
+     "t": "p",
+     "text": "Glutathione is a tripeptide of glutamate, cysteine and glycine, with an unusual gamma peptide bond that protects it from most peptidases. Forman and colleagues review its roles in neutralizing reactive oxygen species, detoxifying electrophiles and regulating protein function through thiol modification [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Synthesis"
+    },
+    {
+     "t": "p",
+     "text": "Lu describes the two-step pathway. Glutamate-cysteine ligase joins glutamate and cysteine, and glutathione synthetase then adds glycine. The first step is rate-limiting and is regulated by cysteine availability and by feedback from glutathione itself [2]."
+    },
+    {
+     "t": "h2",
+     "text": "Measurement"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Reduced (GSH) and oxidized (GSSG) forms are measured together, and their ratio is a common index of redox state [1].",
+      "Samples must be stabilized quickly, because glutathione oxidizes readily after collection [1].",
+      "Methods include enzymatic recycling assays and HPLC or mass spectrometry [1]."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Forman HJ, Zhang H, Rinna A. Glutathione: overview of its protective roles, measurement, and biosynthesis. Mol Aspects Med. 2009;30(1-2):1-12.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2696075/"
+    },
+    {
+     "label": "Lu SC. Glutathione synthesis. Biochim Biophys Acta. 2013;1830(5):3143-3153.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3549305/"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "5-amino-1mq-nnmt-inhibitor-diet-induced-obesity-mice",
+   "title": "NNMT inhibitor 5-amino-1MQ reverses diet-induced weight gain in mice, Biochemical Pharmacology study",
+   "dek": "University of Texas Medical Branch researchers reported that the small-molecule enzyme inhibitor reduced body weight and fat mass in obese mice without changing food intake.",
+   "date": "2026-12-18",
+   "topic": "mechanisms",
+   "compounds": [
+    "5-amino-1mq"
+   ],
+   "keyFindings": [
+    "5-amino-1MQ is a membrane-permeable small-molecule inhibitor of nicotinamide N-methyltransferase (NNMT) [1].",
+    "In diet-induced obese mice, treated animals lost about 5.1% of body weight over 11 days while controls gained about 1.4% [1].",
+    "White adipose tissue mass and adipocyte size fell by about 35% and more than 30% [1]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "Why NNMT"
+    },
+    {
+     "t": "p",
+     "text": "NNMT is an enzyme highly expressed in fat and liver that uses nicotinamide and the methyl donor S-adenosylmethionine (SAM). A 2014 Nature study showed that reducing NNMT in mice protected them from diet-induced obesity, making it a research target [2]."
+    },
+    {
+     "t": "h2",
+     "text": "The compound"
+    },
+    {
+     "t": "p",
+     "text": "Neelakantan and colleagues developed a series of quinolinium-based NNMT inhibitors and selected 5-amino-1-methylquinolinium (5-amino-1MQ) for its selectivity and ability to cross cell membranes. In cultured fat cells it raised NAD+ and SAM levels [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Findings in obese mice"
+    },
+    {
+     "t": "p",
+     "text": "In diet-induced obese mice, 11 days of treatment produced a loss of about 5.1% of body weight while controls gained about 1.4%. White adipose tissue mass fell about 35%, adipocyte size fell more than 30% and plasma total cholesterol was about 30% lower. Food intake did not differ significantly between groups [1]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Neelakantan H, et al. Selective and membrane-permeable small molecule inhibitors of nicotinamide N-methyltransferase reverse high fat diet-induced obesity in mice. Biochem Pharmacol. 2018;147:141-152.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5826726/"
+    },
+    {
+     "label": "Kraus D, et al. Nicotinamide N-methyltransferase knockdown protects against diet-induced obesity. Nature. 2014;508:258-262.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4107212/"
+    }
+   ],
+   "stats": [
+    {
+     "value": "−5.1%",
+     "label": "Body weight in 11 days (mice)"
+    },
+    {
+     "value": "~35%",
+     "label": "Lower white adipose tissue mass"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "5-amino-1mq-aged-muscle-stem-cells-regeneration",
+   "title": "NNMT inhibition activates aged muscle stem cells and improves regeneration in old mice",
+   "dek": "A follow-up study in Biochemical Pharmacology tested 5-amino-1MQ in 24-month-old mice after muscle injury.",
+   "date": "2026-12-18",
+   "topic": "mechanisms",
+   "compounds": [
+    "5-amino-1mq"
+   ],
+   "keyFindings": [
+    "NNMT protein was about threefold higher in aged mouse muscle than in young muscle [1].",
+    "After one week, proliferating muscle stem cells rose by about 60% to 75% versus control [1].",
+    "Myofiber cross-sectional area was up to 1.8-fold larger and peak torque 67% higher [1]."
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "Muscle stem cells and age"
+    },
+    {
+     "t": "p",
+     "text": "Muscle stem cells, also called satellite cells, repair skeletal muscle after injury but become less active with age. Neelakantan and colleagues found that NNMT is about three times more abundant in aged mouse muscle than in young muscle, and asked whether inhibiting it would affect regeneration [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Study design"
+    },
+    {
+     "t": "p",
+     "text": "The team injured a lower-leg muscle in 24-month-old mice and treated them with the NNMT inhibitor 5-amino-1MQ or a control, then measured stem-cell activity, fiber size and muscle strength [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Findings"
+    },
+    {
+     "t": "p",
+     "text": "After one week, the number of proliferating muscle stem cells rose by about 60% to 75%. Myofiber cross-sectional area was up to 1.8-fold larger than in controls, and peak contractile torque was 67% higher. Serum chemistry showed no significant differences between groups [1]."
+    },
+    {
+     "t": "p",
+     "text": "The results extend earlier research on NNMT as a metabolic regulator, first highlighted in a 2014 Nature study [2]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Neelakantan H, et al. Small molecule nicotinamide N-methyltransferase inhibitor activates senescent muscle stem cells and improves regenerative capacity of aged skeletal muscle. Biochem Pharmacol. 2019;163:481-492.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6469996/"
+    },
+    {
+     "label": "Kraus D, et al. Nicotinamide N-methyltransferase knockdown protects against diet-induced obesity. Nature. 2014;508:258-262.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4107212/"
+    }
+   ],
+   "stats": [
+    {
+     "value": "+67%",
+     "label": "Peak torque vs control (aged mice)"
+    },
+    {
+     "value": "1.8x",
+     "label": "Myofiber cross-sectional area"
+    }
+   ],
+   "readMin": 2
+  }
+ ],
+ "tracker": [
+  {
+   "name": "Cagrilintide / semaglutide",
+   "sponsor": "Novo Nordisk",
+   "cls": "GLP-1 + amylin",
+   "stage": "approved",
+   "status": "FDA approved",
+   "milestone": "Dec 17, 2026",
+   "source": "https://www.globenewswire.com/news-release/2026/12/17/3424107/0/en/fda-approves-novo-s-glemway-cagrisema-the-first-dual-glp-1-and-amylin-peptide-combination-treatment-for-weight-loss.html"
+  },
+  {
+   "name": "Tirzepatide",
+   "sponsor": "Eli Lilly",
+   "cls": "GIP / GLP-1",
+   "stage": "approved",
+   "status": "FDA approved",
+   "milestone": "2022 and 2023 indications",
+   "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-new-medication-chronic-weight-management",
+   "compound": "tirzepatide"
+  },
+  {
+   "name": "Mazdutide",
+   "sponsor": "Innovent",
+   "cls": "GCG / GLP-1",
+   "stage": "approved",
+   "status": "Approved by China NMPA",
+   "milestone": "June 2025",
+   "source": "https://www.biospace.com/press-releases/innovent-announces-mazdutide-first-dual-gcg-glp-1-receptor-agonist-received-approval-from-chinas-nmpa-for-chronic-weight-management"
+  },
+  {
+   "name": "Retatrutide",
+   "sponsor": "Eli Lilly",
+   "cls": "GIP / GLP-1 / GCG",
+   "stage": "p3",
+   "status": "Phase 3 positive",
+   "milestone": "BLA planned Q1 2027",
+   "source": "https://www.hcplive.com/view/retatrutide-meets-phase-3-weight-loss-endpoints-in-2-obesity-trials",
+   "compound": "retatrutide"
+  },
+  {
+   "name": "Survodutide",
+   "sponsor": "Boehringer Ingelheim",
+   "cls": "GCG / GLP-1",
+   "stage": "p3",
+   "status": "Phase 3 published",
+   "milestone": "SYNCHRONIZE-1, Jun 2026",
+   "source": "https://www.acc.org/latest-in-cardiology/journal-scans/2026/06/15/17/15/synchronize-1"
+  },
+  {
+   "name": "Elamipretide (SS-31)",
+   "sponsor": "Stealth BioTherapeutics",
+   "cls": "Mitochondria-targeted peptide",
+   "stage": "approved",
+   "status": "FDA accelerated approval",
+   "milestone": "Sep 19, 2025 · Barth syndrome",
+   "source": "https://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-first-treatment-barth-syndrome",
+   "compound": "ss-31"
+  },
+  {
+   "name": "Thymalfasin (thymosin α1)",
+   "sponsor": "Multiple",
+   "cls": "Thymic peptide",
+   "stage": "approved",
+   "status": "Approved in 35+ countries",
+   "milestone": "Outside the US",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7747025/",
+   "compound": "thymosin-alpha-1"
+  }
+ ]
 }
