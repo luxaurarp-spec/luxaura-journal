@@ -1,6 +1,124 @@
 {
  "posts": [
   {
+   "slug": "retatrutide-triumph-5-head-to-head-tirzepatide-phase-3",
+   "title": "Retatrutide outperforms tirzepatide in TRIUMPH-5, the first head-to-head Phase 3 trial of the two incretin agonists",
+   "dek": "In 863 adults with class 2 or 3 obesity, the triple agonist produced a mean body-weight change of −25.7% at 80 weeks versus −20.3% for the dual agonist.",
+   "date": "2026-12-19",
+   "topic": "clinical",
+   "compounds": [
+    "retatrutide",
+    "tirzepatide"
+   ],
+   "badge": "Phase 3",
+   "featured": true,
+   "keyFindings": [
+    "TRIUMPH-5 randomized 863 adults with a BMI of 35 or higher, about half with type 2 diabetes, for 80 weeks [1][2].",
+    "Mean body-weight change was −25.7% with retatrutide versus −20.3% with tirzepatide (efficacy estimand) [1].",
+    "Lilly plans to submit a Biologics License Application for retatrutide by the first quarter of 2027 [1]."
+   ],
+   "stats": [
+    {
+     "value": "863",
+     "label": "Adults randomized"
+    },
+    {
+     "value": "−25.7%",
+     "label": "Body-weight change, retatrutide, 80 weeks"
+    },
+    {
+     "value": "−20.3%",
+     "label": "Body-weight change, tirzepatide, 80 weeks"
+    }
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "Two generations of incretin research, compared directly"
+    },
+    {
+     "t": "p",
+     "text": "Tirzepatide acts on two receptors, GIP and GLP-1. Retatrutide adds a third, the glucagon receptor. Until now the two had only been compared across separate trials. TRIUMPH-5, announced by Eli Lilly on December 7, 2026, is the first randomized Phase 3 trial to test them against each other [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Study design"
+    },
+    {
+     "t": "p",
+     "text": "The double-blind trial randomized 863 adults with class 2 or 3 obesity (BMI of 35 or higher), with or without type 2 diabetes, one-to-one to retatrutide or tirzepatide, each escalated to the maximum tolerated level. Sites were in the United States, Argentina, Germany and Poland, and the treatment period was 80 weeks [1][2]."
+    },
+    {
+     "t": "h2",
+     "text": "Results"
+    },
+    {
+     "t": "p",
+     "text": "The primary endpoint was percent change in body weight at 80 weeks. Mean change was −25.7% with retatrutide and −20.3% with tirzepatide [1]."
+    },
+    {
+     "t": "list",
+     "items": [
+      "Participants without type 2 diabetes: −28.9% with retatrutide versus −23.5% with tirzepatide [1].",
+      "Participants with type 2 diabetes: −22.8% versus −17.3% [1].",
+      "Share reaching a BMI below 30: 50.0% versus 32.7%, a secondary analysis not controlled for multiplicity [1]."
+     ]
+    },
+    {
+     "t": "p",
+     "text": "Gastrointestinal events were the most common adverse events in both groups. Discontinuation because of adverse events was 7.9% with retatrutide and 3.9% with tirzepatide [1]. Independent coverage in HCPLive summarizes the same topline figures [3]."
+    },
+    {
+     "t": "h2",
+     "text": "Road to approval"
+    },
+    {
+     "t": "p",
+     "text": "Full results are expected at a medical meeting and in a peer-reviewed journal. Retatrutide remains investigational, and Lilly plans to file for obesity by the first quarter of 2027 [1]."
+    },
+    {
+     "t": "timeline",
+     "steps": [
+      {
+       "label": "Phase 2 obesity trial published",
+       "date": "Jun 2023",
+       "done": true
+      },
+      {
+       "label": "TRIUMPH-4, first Phase 3 readout",
+       "date": "Dec 2025",
+       "done": true
+      },
+      {
+       "label": "TRIUMPH-5 head-to-head topline",
+       "date": "Dec 7, 2026",
+       "done": true
+      },
+      {
+       "label": "Biologics License Application",
+       "date": "Planned Q1 2027",
+       "done": false
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "label": "Eli Lilly and Company. TRIUMPH-5 topline results: retatrutide versus tirzepatide. Press release, Dec 7, 2026.",
+     "url": "https://investor.lilly.com/node/55396"
+    },
+    {
+     "label": "ClinicalTrials.gov. NCT06662383 (TRIUMPH-5).",
+     "url": "https://clinicaltrials.gov/study/NCT06662383"
+    },
+    {
+     "label": "HCPLive. Retatrutide tops tirzepatide for weight loss in TRIUMPH-5. Dec 18, 2026.",
+     "url": "https://www.hcplive.com/view/retatrutide-tops-tirzepatide-for-weight-loss-in-triumph-5"
+    }
+   ],
+   "readMin": 2
+  },
+  {
    "slug": "ghk-cu-gene-expression-data-copper-peptide",
    "title": "GHK-Cu and the genome: what gene-expression data reveal about the copper tripeptide",
    "dek": "A review in the International Journal of Molecular Sciences maps how the plasma tripeptide GHK is associated with shifts in roughly a third of human genes in expression datasets.",
@@ -1900,8 +2018,8 @@
    "cls": "GIP / GLP-1 / GCG",
    "stage": "p3",
    "status": "Phase 3 positive",
-   "milestone": "BLA planned Q1 2027",
-   "source": "https://www.hcplive.com/view/retatrutide-meets-phase-3-weight-loss-endpoints-in-2-obesity-trials",
+   "milestone": "Beat tirzepatide head-to-head · BLA planned Q1 2027",
+   "source": "https://investor.lilly.com/node/55396",
    "compound": "retatrutide"
   },
   {
