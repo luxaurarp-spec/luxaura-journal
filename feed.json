@@ -1,6 +1,107 @@
 {
   "posts": [
     {
+      "slug": "brp3-brinp3-peptide-appetite-cell-stanford-copenhagen",
+      "title": "Naturally occurring peptide BRP3 reduces food intake in mice, Cell study reports",
+      "dek": "Researchers at the University of Copenhagen and Stanford describe a 26-amino-acid peptide from the BRINP3 protein that acts through an appetite pathway separate from GLP-1, with no sign of taste aversion in mice.",
+      "date": "2026-12-21",
+      "topic": "mechanisms",
+      "compounds": [],
+      "keyFindings": [
+        "BRP3, a 26-amino-acid fragment of BRINP3, is found naturally in mouse and human blood [1][2].",
+        "Obese mice given BRP3 for two weeks showed about a 10% reduction in body weight and lower body fat [1].",
+        "The effect ran through neurons separate from those used by semaglutide, and the two combined had a larger effect in mice [2]."
+      ],
+      "stats": [
+        {
+          "value": "26",
+          "label": "Amino acids in BRP3"
+        },
+        {
+          "value": "~10%",
+          "label": "Body-weight reduction, obese mice, 2 weeks"
+        },
+        {
+          "value": "2,683",
+          "label": "Peptides predicted by the screen"
+        }
+      ],
+      "body": [
+        {
+          "t": "h2",
+          "text": "A peptide found by prediction"
+        },
+        {
+          "t": "p",
+          "text": "A study published in Cell on December 1, 2026 describes BRP3, a peptide cut from the protein BRINP3 [2][3]. The work was led by Niels Banhos Danneskiold-Samsøe at the University of Copenhagen with Katrin Svensson at Stanford University, with 52 authors in total [1][2]. ScienceDaily covered the research on December 20 [4]."
+        },
+        {
+          "t": "p",
+          "text": "It builds on a 2025 Nature study from the Svensson lab [5]. That team built an algorithm, Peptide Predictor, that scanned roughly 20,000 human protein-coding genes for sites where prohormone convertase enzymes cut larger proteins. It narrowed the search to 373 prohormones and 2,683 predicted peptides, then screened 100 of them on cultured neurons [2][5]."
+        },
+        {
+          "t": "h2",
+          "text": "What the Cell study found"
+        },
+        {
+          "t": "p",
+          "text": "BRP3 is 26 amino acids long and occurs naturally in the blood of both mice and humans [1][2]. In mice, including obese mice kept on a high-fat diet, it reduced food intake and body weight. Obese mice lost about 10% of body weight over two weeks of treatment, along with body fat [1][3]."
+        },
+        {
+          "t": "p",
+          "text": "The researchers also tested the reverse. Mice lacking the BRINP3 gene ate more and gained more weight on a high-calorie diet, and human genetic association data link the gene to body mass index [1][3]."
+        },
+        {
+          "t": "list",
+          "items": [
+            "No taste aversion: mice showed no sign of finding food less rewarding, a standard rodent measure [1][2].",
+            "Separate pathway: silencing the neurons BRP3 activates removed its appetite effect but not the effect of semaglutide [2].",
+            "Additive in mice: BRP3 combined with semaglutide produced more body-weight reduction than BRP3 alone [1][2].",
+            "BRP3 slowed gastric emptying in mice, while the earlier peptide BRP did not [2]."
+          ]
+        },
+        {
+          "t": "h2",
+          "text": "The earlier peptide, BRP"
+        },
+        {
+          "t": "p",
+          "text": "The 2025 Nature paper reported BRP, a 12-amino-acid peptide from the related protein BRINP2. In cultured neurons it raised activity about tenfold, compared with about threefold for GLP-1. In lean mice and minipigs it cut food intake in the following hour by up to 50% [2][5]."
+        },
+        {
+          "t": "h2",
+          "text": "Road ahead"
+        },
+        {
+          "t": "p",
+          "text": "All results so far are from cells and animals. The receptor that BRP3 binds has not been identified, and the authors say that step is needed before any drug development. They also say much work remains to learn whether the findings translate to humans [1][2]. The discovery is patented [1]."
+        }
+      ],
+      "sources": [
+        {
+          "label": "University of Copenhagen. News release on the BRP3 peptide study (Danneskiold-Samsøe NB, et al.). Dec 2, 2026.",
+          "url": "https://www.ku.dk/news/all-news/new-study-points-to-a-different-route-to-weight-loss-that-may-avoid-some-limitations-of-current-treatments"
+        },
+        {
+          "label": "Stanford Medicine. News release on BRP and BRP3 peptides (Svensson K, et al.), via EurekAlert!. Dec 2, 2026.",
+          "url": "https://www.eurekalert.org/news-releases/1154330"
+        },
+        {
+          "label": "Lone et al. A BRINP3-derived peptide suppresses food ingestion without taste aversion. Cell. 2026. doi:10.1016/j.cell.2026.11.004.",
+          "url": "https://doi.org/10.1016/j.cell.2026.11.004"
+        },
+        {
+          "label": "ScienceDaily. Coverage of the BRP and BRP3 peptide studies. Dec 20, 2026.",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm"
+        },
+        {
+          "label": "Coassolo L, et al. Prohormone cleavage prediction uncovers a non-incretin anti-obesity peptide. Nature. 2025;641:192. doi:10.1038/s41586-025-08683-y.",
+          "url": "https://doi.org/10.1038/s41586-025-08683-y"
+        }
+      ],
+      "readMin": 3
+    },
+    {
       "slug": "epitalon-epithalamin-narrative-review-ijms-2026",
       "title": "Epitalon and epithalamin: a 2026 review sorts mechanistic, preclinical and clinical evidence",
       "dek": "A narrative review in the International Journal of Molecular Sciences weighs four decades of research on the pineal tetrapeptide and sets out what independent studies are still needed.",
