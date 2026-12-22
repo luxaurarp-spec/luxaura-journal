@@ -1,94 +1,6 @@
 {
   "posts": [
     {
-      "slug": "setmelanotide-mc4r-peptide-astrazeneca-rhythm-acquisition",
-      "title": "Setmelanotide, an approved MC4R peptide, anchors AstraZeneca's $10.1 billion Rhythm deal",
-      "dek": "AstraZeneca has agreed to acquire Rhythm Pharmaceuticals, developer of setmelanotide, an eight-amino-acid cyclic peptide that is approved in the US, EU, UK and Japan for rare forms of obesity driven by MC4R pathway defects.",
-      "date": "2026-12-22",
-      "topic": "regulatory",
-      "compounds": [],
-      "keyFindings": [
-        "AstraZeneca agreed on December 15, 2026 to acquire Rhythm for $128 per share in cash, about $10.1 billion, plus up to $14 per share tied to regulatory milestones [1][2].",
-        "Setmelanotide is an eight-amino-acid cyclic peptide that activates the melanocortin-4 receptor (MC4R) [2].",
-        "It is approved in the US for acquired hypothalamic obesity and for several genetically confirmed rare obesity disorders [1]."
-      ],
-      "stats": [
-        {
-          "value": "$10.1B",
-          "label": "Upfront equity value"
-        },
-        {
-          "value": "8",
-          "label": "Amino acids in setmelanotide"
-        },
-        {
-          "value": "1H 2027",
-          "label": "Expected closing"
-        }
-      ],
-      "body": [
-        {
-          "t": "h2",
-          "text": "The deal"
-        },
-        {
-          "t": "p",
-          "text": "On December 15, 2026, AstraZeneca and Rhythm Pharmaceuticals announced an agreement for AstraZeneca to acquire Rhythm for $128 per share in cash, an equity value of about $10.1 billion. Each share also receives a contingent value right worth up to $14, about $1.1 billion in total, payable on certain regulatory milestones [1]. Rhythm will join Alexion, AstraZeneca Rare Disease, and closing is expected in the first half of 2027 [2]."
-        },
-        {
-          "t": "h2",
-          "text": "The peptide at the center"
-        },
-        {
-          "t": "p",
-          "text": "Setmelanotide is an eight-amino-acid cyclic peptide that activates the melanocortin-4 receptor (MC4R), a brain receptor in the pathway that signals energy balance and satiety. Rhythm describes it as the first and only approved therapy targeting MC4R pathway impairment [2]."
-        },
-        {
-          "t": "h2",
-          "text": "Where it is approved"
-        },
-        {
-          "t": "list",
-          "items": [
-            "United States: acquired hypothalamic obesity from age 4, and Bardet-Biedl syndrome or POMC, PCSK1 or LEPR deficiency confirmed by an FDA-approved test from age 2 [1].",
-            "European Union and United Kingdom: authorized for the same groups of conditions [1].",
-            "Japan and other countries: approved [1][2]."
-          ]
-        },
-        {
-          "t": "p",
-          "text": "The acquired hypothalamic obesity trial that supported the most recent indication was published in the New England Journal of Medicine in 2026 [2]."
-        },
-        {
-          "t": "h2",
-          "text": "The pipeline"
-        },
-        {
-          "t": "p",
-          "text": "Rhythm is also studying setmelanotide in Prader-Willi syndrome and developing two next-generation MC4R agonists: bivamelagon, an oral candidate, and RM-718, an injectable [1][2]."
-        },
-        {
-          "t": "h2",
-          "text": "Why it matters for peptide research"
-        },
-        {
-          "t": "p",
-          "text": "Setmelanotide shows a route from receptor biology to approval: a specific pathway defect, confirmed by genetic testing, matched to a peptide that acts on that pathway. A deal of this size from a large pharmaceutical company signals continued investment in peptide medicines for rare diseases [1][2]."
-        }
-      ],
-      "sources": [
-        {
-          "label": "Rhythm Pharmaceuticals. AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease portfolio. Dec 15, 2026.",
-          "url": "https://ir.rhythmtx.com/news-releases/news-release-details/astrazeneca-acquire-rhythm-pharmaceuticals-expanding-its-rare"
-        },
-        {
-          "label": "BioPharm International. AstraZeneca to acquire Rhythm Pharmaceuticals and its MC4R peptide setmelanotide for $10.1 billion. Dec 15, 2026.",
-          "url": "https://www.biopharminternational.com/view/astrazeneca-to-acquire-rhythm-pharmaceuticals-and-its-mc4r-peptide-setmelanotide-for-10-1-billion"
-        }
-      ],
-      "readMin": 2
-    },
-    {
       "slug": "brp3-brinp3-peptide-appetite-cell-stanford-copenhagen",
       "title": "Naturally occurring peptide BRP3 reduces food intake in mice, Cell study reports",
       "dek": "Researchers at the University of Copenhagen and Stanford describe a 26-amino-acid peptide from the BRINP3 protein that acts through an appetite pathway separate from GLP-1, with no sign of taste aversion in mice.",
@@ -357,81 +269,6 @@
       "readMin": 2
     },
     {
-      "slug": "retatrutide-triumph-2-phase-3-type-2-diabetes-lancet",
-      "title": "Retatrutide TRIUMPH-2 Phase 3 results published in The Lancet",
-      "dek": "The 80-week trial in adults with type 2 diabetes and obesity or overweight reported body-weight reductions of up to 20.8% and A1C reductions of up to 1.6 points versus placebo.",
-      "date": "2026-12-21",
-      "topic": "clinical",
-      "compounds": [
-        "retatrutide"
-      ],
-      "keyFindings": [
-        "TRIUMPH-2 randomized 1,152 adults across three retatrutide doses and placebo for 80 weeks [1].",
-        "Mean body weight fell 12.7% to 20.8% across doses, versus 4.0% with placebo [1][2].",
-        "A1C fell 1.4 to 1.6 points from a 7.7% baseline, versus 0.2 with placebo [1]."
-      ],
-      "body": [
-        {
-          "t": "h2",
-          "text": "The trial"
-        },
-        {
-          "t": "p",
-          "text": "Retatrutide is an investigational once-weekly agonist of three receptors: GIP, GLP-1 and glucagon. TRIUMPH-2 (NCT05929079) was a Phase 3, randomized, double-blind, placebo-controlled trial in adults with type 2 diabetes and obesity or overweight. Results were presented at the EASD meeting and published in The Lancet, as announced on September 29, 2026 [1]."
-        },
-        {
-          "t": "h2",
-          "text": "Results at 80 weeks"
-        },
-        {
-          "t": "list",
-          "items": [
-            "Body weight: −12.7%, −19.1% and −20.8% across the three dose groups, versus −4.0% with placebo [1][2].",
-            "A1C: −1.4, −1.6 and −1.5 points from a 7.7% baseline, versus −0.2 with placebo [1].",
-            "Up to 40.0% of participants in a retatrutide group reached an A1C below 5.7%, versus 4.4% with placebo [1]."
-          ]
-        },
-        {
-          "t": "p",
-          "text": "Discontinuation due to adverse events ranged from 3.8% to 11.6% across retatrutide groups, versus 4.9% with placebo. Diarrhea and nausea were the most common adverse events [1][2]."
-        },
-        {
-          "t": "h2",
-          "text": "Road to approval"
-        },
-        {
-          "t": "p",
-          "text": "Lilly says it plans to submit a Biologics License Application to the FDA in the first quarter of 2027 [1]. A second Phase 3 trial announced alongside it, TRIUMPH-3, also met its primary endpoint [2]."
-        }
-      ],
-      "sources": [
-        {
-          "label": "Eli Lilly and Company. Retatrutide TRIUMPH-2 results presented at EASD and published in The Lancet. Sep 29, 2026.",
-          "url": "https://investor.lilly.com/node/54981"
-        },
-        {
-          "label": "Eli Lilly and Company. Lilly's triple agonist retatrutide successful in two additional Phase 3 obesity trials. Jul 23, 2026.",
-          "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-successful-two-additional"
-        }
-      ],
-      "badge": "Phase 3",
-      "stats": [
-        {
-          "value": "1,152",
-          "label": "Adults randomized"
-        },
-        {
-          "value": "80 wks",
-          "label": "Trial duration"
-        },
-        {
-          "value": "Q1 2027",
-          "label": "Planned BLA submission"
-        }
-      ],
-      "readMin": 2
-    },
-    {
       "slug": "tirzepatide-fda-cardiovascular-risk-reduction-label-surpass-cvot",
       "title": "FDA adds cardiovascular risk reduction to tirzepatide label, based on SURPASS-CVOT",
       "dek": "The expanded indication covers adults with type 2 diabetes at high cardiovascular risk, making tirzepatide the first dual GIP/GLP-1 agonist with an FDA-cleared cardiovascular claim.",
@@ -512,7 +349,8 @@
           "label": "Primary outcome vs dulaglutide"
         }
       ],
-      "readMin": 2
+      "readMin": 2,
+      "featured": true
     },
     {
       "slug": "ghk-cu-metallopeptide-drug-delivery-translational-roadmap-2026",
@@ -588,80 +426,6 @@
         {
           "value": "~7 days",
           "label": "Sustained release, microsphere models"
-        }
-      ],
-      "readMin": 2
-    },
-    {
-      "slug": "retatrutide-triumph-3-phase-3-cardiovascular-disease-severe-obesity",
-      "title": "Retatrutide TRIUMPH-3: Phase 3 results in adults with severe obesity and cardiovascular disease",
-      "dek": "The 80-week trial enrolled 1,949 adults with a BMI of 35 or more and established cardiovascular disease, and reported body-weight reductions of up to 22.6% versus 3.2% with placebo.",
-      "date": "2026-12-21",
-      "topic": "clinical",
-      "compounds": [
-        "retatrutide"
-      ],
-      "keyFindings": [
-        "TRIUMPH-3 randomized 1,949 adults with BMI of 35 or more and established cardiovascular disease [1].",
-        "Mean body weight fell 21.6% and 22.6% in the two retatrutide groups, versus 3.2% with placebo [1].",
-        "Lilly plans a U.S. Biologics License Application in the first quarter of 2027 [1][2]."
-      ],
-      "body": [
-        {
-          "t": "h2",
-          "text": "The trial"
-        },
-        {
-          "t": "p",
-          "text": "TRIUMPH-3 was an 80-week, randomized, double-blind, placebo-controlled Phase 3 trial of retatrutide, an investigational GIP, GLP-1 and glucagon receptor agonist. It enrolled 1,949 adults with severe obesity (BMI of 35 or more) and established cardiovascular disease, with or without type 2 diabetes. Topline results were announced on July 23, 2026 [1]."
-        },
-        {
-          "t": "h2",
-          "text": "Results"
-        },
-        {
-          "t": "list",
-          "items": [
-            "Body weight: −21.6% and −22.6% in the two retatrutide groups, versus −3.2% with placebo [1].",
-            "Discontinuation due to adverse events: 9.8% and 13.5%, versus 4.8% with placebo [1]."
-          ]
-        },
-        {
-          "t": "p",
-          "text": "Diarrhea and nausea were the most common adverse events, as in other trials of this drug class [1]."
-        },
-        {
-          "t": "h2",
-          "text": "Road to approval"
-        },
-        {
-          "t": "p",
-          "text": "Lilly says it is completing the chemistry, manufacturing and controls package for a Biologics License Application and plans a U.S. submission in the first quarter of 2027. It says the Phase 3 data support global submissions in obesity, knee osteoarthritis pain and obstructive sleep apnea [1][2]."
-        }
-      ],
-      "sources": [
-        {
-          "label": "Eli Lilly and Company. Lilly's triple agonist retatrutide successful in two additional Phase 3 obesity trials. Jul 23, 2026.",
-          "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-successful-two-additional"
-        },
-        {
-          "label": "Eli Lilly and Company. Retatrutide TRIUMPH-2 results presented at EASD and published in The Lancet. Sep 29, 2026.",
-          "url": "https://investor.lilly.com/node/54981"
-        }
-      ],
-      "badge": "Phase 3",
-      "stats": [
-        {
-          "value": "1,949",
-          "label": "Adults randomized"
-        },
-        {
-          "value": "80 wks",
-          "label": "Trial duration"
-        },
-        {
-          "value": "−22.6%",
-          "label": "Body weight, highest-dose group"
         }
       ],
       "readMin": 2
@@ -1266,81 +1030,6 @@
       "readMin": 2
     },
     {
-      "slug": "retatrutide-liver-fat-masld-phase-2a-nature-medicine",
-      "title": "Retatrutide and liver fat: the Phase 2a MASLD substudy in Nature Medicine",
-      "dek": "In a randomized substudy of 98 adults with fatty liver disease, retatrutide reduced liver fat by up to 86% at 48 weeks, and most participants in the higher-dose groups reached normal liver fat.",
-      "date": "2026-12-21",
-      "topic": "clinical",
-      "compounds": [
-        "retatrutide"
-      ],
-      "keyFindings": [
-        "Liver fat fell by 42.9% to 82.4% across retatrutide groups at 24 weeks, versus a 0.3% rise with placebo [1].",
-        "At 48 weeks, the highest-dose group showed an 86.0% relative reduction [1].",
-        "Normal liver fat (below 5%) was reached by 89% and 93% of the two highest-dose groups at 48 weeks [1]."
-      ],
-      "body": [
-        {
-          "t": "h2",
-          "text": "The substudy"
-        },
-        {
-          "t": "p",
-          "text": "Metabolic dysfunction-associated steatotic liver disease (MASLD) is defined by excess fat in the liver. Within its Phase 2 obesity trial, Lilly ran a randomized, double-blind, placebo-controlled substudy in 98 participants with at least 10% liver fat measured by MRI. Results were published in Nature Medicine in June 2024 by Arun Sanyal and colleagues [1]."
-        },
-        {
-          "t": "h2",
-          "text": "Results"
-        },
-        {
-          "t": "list",
-          "items": [
-            "At 24 weeks, relative liver fat change was −42.9%, −57.0%, −81.4% and −82.4% across four retatrutide groups, versus +0.3% with placebo [1].",
-            "At 48 weeks, reductions reached −86.0% in the highest-dose group, versus −4.6% with placebo [1].",
-            "Normal liver fat (below 5%) at 48 weeks: 89% and 93% in the two highest-dose groups [1]."
-          ]
-        },
-        {
-          "t": "p",
-          "text": "Most of the reduction occurred by week 24. Liver fat reduction tracked with lower body weight and abdominal fat and with improvements in insulin sensitivity and blood lipids [1]."
-        },
-        {
-          "t": "h2",
-          "text": "Limitations and outlook"
-        },
-        {
-          "t": "p",
-          "text": "The authors call the results hypothesis-generating: the sample was small and there was no liver biopsy, so effects on inflammation and fibrosis were not assessed [1]. Retatrutide has since reported positive results in several Phase 3 trials, with a U.S. submission planned for early 2027 [2]."
-        }
-      ],
-      "sources": [
-        {
-          "label": "Sanyal AJ, et al. Triple hormone receptor agonist retatrutide for metabolic dysfunction-associated steatotic liver disease: a randomized phase 2a trial. Nat Med. 2024;30(7):2037-2048.",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11271400/"
-        },
-        {
-          "label": "Eli Lilly and Company. Retatrutide TRIUMPH-2 results presented at EASD and published in The Lancet. Sep 29, 2026.",
-          "url": "https://investor.lilly.com/node/54981"
-        }
-      ],
-      "badge": "Phase 2",
-      "stats": [
-        {
-          "value": "98",
-          "label": "Participants in substudy"
-        },
-        {
-          "value": "−86%",
-          "label": "Liver fat, highest dose, 48 wks"
-        },
-        {
-          "value": "93%",
-          "label": "Reached normal liver fat"
-        }
-      ],
-      "readMin": 2
-    },
-    {
       "slug": "tirzepatide-synergy-nash-phase-2-mash-liver-fibrosis-nejm",
       "title": "Tirzepatide in MASH with liver fibrosis: the SYNERGY-NASH Phase 2 trial",
       "dek": "In a 52-week biopsy-based trial published in the New England Journal of Medicine, up to 62% of participants on tirzepatide reached MASH resolution without worsening fibrosis, versus 10% on placebo.",
@@ -1831,124 +1520,6 @@
       "readMin": 2
     },
     {
-      "slug": "retatrutide-triumph-5-head-to-head-tirzepatide-phase-3",
-      "title": "Retatrutide outperforms tirzepatide in TRIUMPH-5, the first head-to-head Phase 3 trial of the two incretin agonists",
-      "dek": "In 863 adults with class 2 or 3 obesity, the triple agonist produced a mean body-weight change of −25.7% at 80 weeks versus −20.3% for the dual agonist.",
-      "date": "2026-12-19",
-      "topic": "clinical",
-      "compounds": [
-        "retatrutide",
-        "tirzepatide"
-      ],
-      "badge": "Phase 3",
-      "featured": true,
-      "keyFindings": [
-        "TRIUMPH-5 randomized 863 adults with a BMI of 35 or higher, about half with type 2 diabetes, for 80 weeks [1][2].",
-        "Mean body-weight change was −25.7% with retatrutide versus −20.3% with tirzepatide (efficacy estimand) [1].",
-        "Lilly plans to submit a Biologics License Application for retatrutide by the first quarter of 2027 [1]."
-      ],
-      "stats": [
-        {
-          "value": "863",
-          "label": "Adults randomized"
-        },
-        {
-          "value": "−25.7%",
-          "label": "Body-weight change, retatrutide, 80 weeks"
-        },
-        {
-          "value": "−20.3%",
-          "label": "Body-weight change, tirzepatide, 80 weeks"
-        }
-      ],
-      "body": [
-        {
-          "t": "h2",
-          "text": "Two generations of incretin research, compared directly"
-        },
-        {
-          "t": "p",
-          "text": "Tirzepatide acts on two receptors, GIP and GLP-1. Retatrutide adds a third, the glucagon receptor. Until now the two had only been compared across separate trials. TRIUMPH-5, announced by Eli Lilly on December 7, 2026, is the first randomized Phase 3 trial to test them against each other [1]."
-        },
-        {
-          "t": "h2",
-          "text": "Study design"
-        },
-        {
-          "t": "p",
-          "text": "The double-blind trial randomized 863 adults with class 2 or 3 obesity (BMI of 35 or higher), with or without type 2 diabetes, one-to-one to retatrutide or tirzepatide, each escalated to the maximum tolerated level. Sites were in the United States, Argentina, Germany and Poland, and the treatment period was 80 weeks [1][2]."
-        },
-        {
-          "t": "h2",
-          "text": "Results"
-        },
-        {
-          "t": "p",
-          "text": "The primary endpoint was percent change in body weight at 80 weeks. Mean change was −25.7% with retatrutide and −20.3% with tirzepatide [1]."
-        },
-        {
-          "t": "list",
-          "items": [
-            "Participants without type 2 diabetes: −28.9% with retatrutide versus −23.5% with tirzepatide [1].",
-            "Participants with type 2 diabetes: −22.8% versus −17.3% [1].",
-            "Share reaching a BMI below 30: 50.0% versus 32.7%, a secondary analysis not controlled for multiplicity [1]."
-          ]
-        },
-        {
-          "t": "p",
-          "text": "Gastrointestinal events were the most common adverse events in both groups. Discontinuation because of adverse events was 7.9% with retatrutide and 3.9% with tirzepatide [1]. Independent coverage in HCPLive summarizes the same topline figures [3]."
-        },
-        {
-          "t": "h2",
-          "text": "Road to approval"
-        },
-        {
-          "t": "p",
-          "text": "Full results are expected at a medical meeting and in a peer-reviewed journal. Retatrutide remains investigational, and Lilly plans to file for obesity by the first quarter of 2027 [1]."
-        },
-        {
-          "t": "timeline",
-          "steps": [
-            {
-              "label": "Phase 2 obesity trial published",
-              "date": "Jun 2023",
-              "done": true
-            },
-            {
-              "label": "TRIUMPH-4, first Phase 3 readout",
-              "date": "Dec 2025",
-              "done": true
-            },
-            {
-              "label": "TRIUMPH-5 head-to-head topline",
-              "date": "Dec 7, 2026",
-              "done": true
-            },
-            {
-              "label": "Biologics License Application",
-              "date": "Planned Q1 2027",
-              "done": false
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "label": "Eli Lilly and Company. TRIUMPH-5 topline results: retatrutide versus tirzepatide. Press release, Dec 7, 2026.",
-          "url": "https://investor.lilly.com/node/55396"
-        },
-        {
-          "label": "ClinicalTrials.gov. NCT06662383 (TRIUMPH-5).",
-          "url": "https://clinicaltrials.gov/study/NCT06662383"
-        },
-        {
-          "label": "HCPLive. Retatrutide tops tirzepatide for weight loss in TRIUMPH-5. Dec 18, 2026.",
-          "url": "https://www.hcplive.com/view/retatrutide-tops-tirzepatide-for-weight-loss-in-triumph-5"
-        }
-      ],
-      "readMin": 2
-    },
-    {
       "slug": "ghk-cu-gene-expression-data-copper-peptide",
       "title": "GHK-Cu and the genome: what gene-expression data reveal about the copper tripeptide",
       "dek": "A review in the International Journal of Molecular Sciences maps how the plasma tripeptide GHK is associated with shifts in roughly a third of human genes in expression datasets.",
@@ -2193,98 +1764,6 @@
         {
           "value": "24",
           "label": "Participants completing both phases"
-        }
-      ],
-      "readMin": 2
-    },
-    {
-      "slug": "retatrutide-triumph-4-knee-osteoarthritis-phase-3",
-      "title": "Retatrutide meets both co-primary endpoints in TRIUMPH-4, its first Phase 3 readout",
-      "dek": "In 445 adults with obesity and knee osteoarthritis, the triple agonist reduced body weight and knee-pain scores compared with placebo over 68 weeks.",
-      "date": "2026-12-18",
-      "topic": "clinical",
-      "compounds": [
-        "retatrutide"
-      ],
-      "keyFindings": [
-        "TRIUMPH-4 randomized 445 adults with obesity or overweight and knee osteoarthritis [1].",
-        "Mean body-weight change reached −28.7% in the highest dose arm versus −2.1% with placebo (efficacy estimand) [1].",
-        "Results from TRIUMPH-4 and TRIUMPH-1-OA appear in an accepted New England Journal of Medicine manuscript [2]."
-      ],
-      "body": [
-        {
-          "t": "h2",
-          "text": "The first Phase 3 result for a triple agonist"
-        },
-        {
-          "t": "p",
-          "text": "Retatrutide acts on three receptors at once: GIP, GLP-1 and glucagon. TRIUMPH-4, announced on December 11, 2025, was the first of its Phase 3 trials to report. The 68-week, double-blind study randomized 445 adults with obesity or overweight and knee osteoarthritis, without diabetes, to one of two retatrutide dose arms or placebo [1]."
-        },
-        {
-          "t": "h2",
-          "text": "Co-primary endpoints"
-        },
-        {
-          "t": "p",
-          "text": "The trial had two co-primary endpoints: percent change in body weight and change in the WOMAC pain score, a standard osteoarthritis measure. Under the efficacy estimand, mean body-weight change was −28.7% and −26.4% in the two retatrutide arms versus −2.1% with placebo. WOMAC pain fell by about 74% to 76% in the retatrutide arms versus about 40% with placebo [1]."
-        },
-        {
-          "t": "p",
-          "text": "An accepted New England Journal of Medicine manuscript reports TRIUMPH-4 together with the companion TRIUMPH-1-OA trial, with results under the treatment-regimen estimand in the same direction [2]. Gastrointestinal events were the most common adverse events, and serious adverse events were more frequent with retatrutide than placebo [2]."
-        },
-        {
-          "t": "h2",
-          "text": "Road to approval"
-        },
-        {
-          "t": "timeline",
-          "steps": [
-            {
-              "label": "Phase 2 obesity trial published",
-              "date": "Jun 2023",
-              "done": true
-            },
-            {
-              "label": "TRIUMPH-4 topline (Phase 3)",
-              "date": "Dec 2025",
-              "done": true
-            },
-            {
-              "label": "Further TRIUMPH Phase 3 readouts",
-              "date": "2026",
-              "done": true
-            },
-            {
-              "label": "Regulatory submission",
-              "date": "Planned",
-              "done": false
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "label": "Eli Lilly and Company. TRIUMPH-4 topline results press release. Dec 11, 2025.",
-          "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-delivered-weight-loss-average"
-        },
-        {
-          "label": "Schnitzer TJ, et al. Retatrutide once weekly in adults with knee osteoarthritis pain and obesity. N Engl J Med. 2026 (accepted manuscript).",
-          "url": "https://eprints.whiterose.ac.uk/id/eprint/247091/1/NEJMoa2610676-manuscript.pdf"
-        },
-        {
-          "label": "ClinicalTrials.gov. NCT05931367 (TRIUMPH-4).",
-          "url": "https://clinicaltrials.gov/study/NCT05931367"
-        }
-      ],
-      "badge": "Phase 3",
-      "stats": [
-        {
-          "value": "445",
-          "label": "Adults randomized"
-        },
-        {
-          "value": "68 wks",
-          "label": "Trial duration"
         }
       ],
       "readMin": 2
@@ -3816,16 +3295,16 @@
   "tracker": [
     {
       "name": "Cagrilintide / semaglutide",
-      "sponsor": "Novo Nordisk",
+      "sponsor": "",
       "cls": "GLP-1 + amylin",
       "stage": "approved",
       "status": "FDA approved",
       "milestone": "Dec 17, 2026",
-      "source": "https://www.globenewswire.com/news-release/2026/12/17/3424107/0/en/fda-approves-novo-s-glemway-cagrisema-the-first-dual-glp-1-and-amylin-peptide-combination-treatment-for-weight-loss.html"
+      "source": "https://www.beckershospitalreview.com/glp-1s/fda-approves-1st-glp-1-amylin-combo-for-weight-loss/"
     },
     {
       "name": "Tirzepatide",
-      "sponsor": "Eli Lilly",
+      "sponsor": "",
       "cls": "GIP / GLP-1",
       "stage": "approved",
       "status": "FDA approved",
@@ -3835,26 +3314,26 @@
     },
     {
       "name": "Mazdutide",
-      "sponsor": "Innovent",
+      "sponsor": "",
       "cls": "GCG / GLP-1",
       "stage": "approved",
       "status": "Approved by China NMPA",
       "milestone": "June 2025",
-      "source": "https://www.biospace.com/press-releases/innovent-announces-mazdutide-first-dual-gcg-glp-1-receptor-agonist-received-approval-from-chinas-nmpa-for-chronic-weight-management"
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41028652/"
     },
     {
       "name": "Retatrutide",
-      "sponsor": "Eli Lilly",
+      "sponsor": "",
       "cls": "GIP / GLP-1 / GCG",
       "stage": "p3",
       "status": "Phase 3 positive",
       "milestone": "Beat tirzepatide head-to-head · BLA planned Q1 2027",
-      "source": "https://investor.lilly.com/node/55396",
+      "source": "https://www.hcplive.com/view/retatrutide-meets-phase-3-weight-loss-endpoints-in-2-obesity-trials",
       "compound": "retatrutide"
     },
     {
       "name": "Survodutide",
-      "sponsor": "Boehringer Ingelheim",
+      "sponsor": "",
       "cls": "GCG / GLP-1",
       "stage": "p3",
       "status": "Phase 3 published",
@@ -3863,7 +3342,7 @@
     },
     {
       "name": "Elamipretide (SS-31)",
-      "sponsor": "Stealth BioTherapeutics",
+      "sponsor": "",
       "cls": "Mitochondria-targeted peptide",
       "stage": "approved",
       "status": "FDA accelerated approval",
@@ -3873,7 +3352,7 @@
     },
     {
       "name": "Thymalfasin (thymosin α1)",
-      "sponsor": "Multiple",
+      "sponsor": "",
       "cls": "Thymic peptide",
       "stage": "approved",
       "status": "Approved in 35+ countries",
