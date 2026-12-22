@@ -1,6 +1,94 @@
 {
   "posts": [
     {
+      "slug": "setmelanotide-mc4r-peptide-astrazeneca-rhythm-acquisition",
+      "title": "Setmelanotide, an approved MC4R peptide, anchors AstraZeneca's $10.1 billion Rhythm deal",
+      "dek": "AstraZeneca has agreed to acquire Rhythm Pharmaceuticals, developer of setmelanotide, an eight-amino-acid cyclic peptide that is approved in the US, EU, UK and Japan for rare forms of obesity driven by MC4R pathway defects.",
+      "date": "2026-12-22",
+      "topic": "regulatory",
+      "compounds": [],
+      "keyFindings": [
+        "AstraZeneca agreed on December 15, 2026 to acquire Rhythm for $128 per share in cash, about $10.1 billion, plus up to $14 per share tied to regulatory milestones [1][2].",
+        "Setmelanotide is an eight-amino-acid cyclic peptide that activates the melanocortin-4 receptor (MC4R) [2].",
+        "It is approved in the US for acquired hypothalamic obesity and for several genetically confirmed rare obesity disorders [1]."
+      ],
+      "stats": [
+        {
+          "value": "$10.1B",
+          "label": "Upfront equity value"
+        },
+        {
+          "value": "8",
+          "label": "Amino acids in setmelanotide"
+        },
+        {
+          "value": "1H 2027",
+          "label": "Expected closing"
+        }
+      ],
+      "body": [
+        {
+          "t": "h2",
+          "text": "The deal"
+        },
+        {
+          "t": "p",
+          "text": "On December 15, 2026, AstraZeneca and Rhythm Pharmaceuticals announced an agreement for AstraZeneca to acquire Rhythm for $128 per share in cash, an equity value of about $10.1 billion. Each share also receives a contingent value right worth up to $14, about $1.1 billion in total, payable on certain regulatory milestones [1]. Rhythm will join Alexion, AstraZeneca Rare Disease, and closing is expected in the first half of 2027 [2]."
+        },
+        {
+          "t": "h2",
+          "text": "The peptide at the center"
+        },
+        {
+          "t": "p",
+          "text": "Setmelanotide is an eight-amino-acid cyclic peptide that activates the melanocortin-4 receptor (MC4R), a brain receptor in the pathway that signals energy balance and satiety. Rhythm describes it as the first and only approved therapy targeting MC4R pathway impairment [2]."
+        },
+        {
+          "t": "h2",
+          "text": "Where it is approved"
+        },
+        {
+          "t": "list",
+          "items": [
+            "United States: acquired hypothalamic obesity from age 4, and Bardet-Biedl syndrome or POMC, PCSK1 or LEPR deficiency confirmed by an FDA-approved test from age 2 [1].",
+            "European Union and United Kingdom: authorized for the same groups of conditions [1].",
+            "Japan and other countries: approved [1][2]."
+          ]
+        },
+        {
+          "t": "p",
+          "text": "The acquired hypothalamic obesity trial that supported the most recent indication was published in the New England Journal of Medicine in 2026 [2]."
+        },
+        {
+          "t": "h2",
+          "text": "The pipeline"
+        },
+        {
+          "t": "p",
+          "text": "Rhythm is also studying setmelanotide in Prader-Willi syndrome and developing two next-generation MC4R agonists: bivamelagon, an oral candidate, and RM-718, an injectable [1][2]."
+        },
+        {
+          "t": "h2",
+          "text": "Why it matters for peptide research"
+        },
+        {
+          "t": "p",
+          "text": "Setmelanotide shows a route from receptor biology to approval: a specific pathway defect, confirmed by genetic testing, matched to a peptide that acts on that pathway. A deal of this size from a large pharmaceutical company signals continued investment in peptide medicines for rare diseases [1][2]."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Rhythm Pharmaceuticals. AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease portfolio. Dec 15, 2026.",
+          "url": "https://ir.rhythmtx.com/news-releases/news-release-details/astrazeneca-acquire-rhythm-pharmaceuticals-expanding-its-rare"
+        },
+        {
+          "label": "BioPharm International. AstraZeneca to acquire Rhythm Pharmaceuticals and its MC4R peptide setmelanotide for $10.1 billion. Dec 15, 2026.",
+          "url": "https://www.biopharminternational.com/view/astrazeneca-to-acquire-rhythm-pharmaceuticals-and-its-mc4r-peptide-setmelanotide-for-10-1-billion"
+        }
+      ],
+      "readMin": 2
+    },
+    {
       "slug": "brp3-brinp3-peptide-appetite-cell-stanford-copenhagen",
       "title": "Naturally occurring peptide BRP3 reduces food intake in mice, Cell study reports",
       "dek": "Researchers at the University of Copenhagen and Stanford describe a 26-amino-acid peptide from the BRINP3 protein that acts through an appetite pathway separate from GLP-1, with no sign of taste aversion in mice.",
