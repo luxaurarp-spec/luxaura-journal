@@ -289,7 +289,7 @@
         },
         {
           "t": "p",
-          "text": "The FDA expanded the label of tirzepatide, a once-weekly dual GIP and GLP-1 receptor agonist, on August 28, 2026. It now includes reducing the risk of major adverse cardiovascular events (cardiovascular death, non-fatal heart attack or non-fatal stroke) in adults with type 2 diabetes at high cardiovascular risk. Coverage described it as the first dual incretin agonist with an FDA-cleared cardiovascular risk-reduction claim [1]."
+          "text": "The FDA expanded the label of tirzepatide, a dual GIP and GLP-1 receptor agonist, on August 28, 2026. It now includes reducing the risk of major adverse cardiovascular events (cardiovascular death, non-fatal heart attack or non-fatal stroke) in adults with type 2 diabetes at high cardiovascular risk. Coverage described it as the first dual incretin agonist with an FDA-cleared cardiovascular risk-reduction claim [1]."
         },
         {
           "t": "h2",
@@ -1058,7 +1058,7 @@
         },
         {
           "t": "p",
-          "text": "The trial enrolled 190 adults at 130 sites in 10 countries, all with biopsy-confirmed MASH and F2 or F3 fibrosis. Participants received one of three tirzepatide doses or placebo once weekly for 52 weeks, with liver biopsies at the start and end [2]."
+          "text": "The trial enrolled 190 adults at 130 sites in 10 countries, all with biopsy-confirmed MASH and F2 or F3 fibrosis. Participants were randomized to one of three tirzepatide study arms or placebo for 52 weeks, with liver biopsies at the start and end [2]."
         },
         {
           "t": "h2",
@@ -1113,7 +1113,7 @@
     },
     {
       "slug": "thymosin-beta-4-rgn-259-neurotrophic-keratopathy-phase-3-seer-1",
-      "title": "Thymosin β4 eye drops in a Phase 3 neurotrophic keratopathy trial: SEER-1",
+      "title": "Thymosin β4 ophthalmic solution in a Phase 3 neurotrophic keratopathy trial: SEER-1",
       "dek": "A small randomized, double-masked Phase 3 trial of RGN-259, a thymosin β4 ophthalmic solution, reported higher rates of complete corneal healing and improved comfort versus placebo.",
       "date": "2026-12-21",
       "topic": "clinical",
@@ -1712,7 +1712,7 @@
       ],
       "keyFindings": [
         "NAD+ in peripheral blood mononuclear cells rose about 60% versus placebo [1].",
-        "No serious adverse events were reported, and adherence exceeded 95% [1].",
+        "No serious adverse events were reported [1].",
         "Cardiovascular readouts were exploratory and framed as hypotheses for larger trials [1]."
       ],
       "body": [
@@ -1793,7 +1793,7 @@
         },
         {
           "t": "p",
-          "text": "The paper reported preclinical studies in rodent models and early clinical pharmacology, including a pharmacokinetic profile compatible with once-weekly administration [1]."
+          "text": "The paper reported preclinical studies in rodent models and early clinical pharmacology, including its pharmacokinetic profile [1]."
         },
         {
           "t": "h2",
@@ -1847,7 +1847,7 @@
         },
         {
           "t": "p",
-          "text": "On December 20, 2024, the FDA approved tirzepatide for moderate to severe obstructive sleep apnea (OSA) in adults with obesity, alongside a reduced-calorie diet and increased physical activity. The agency described it as the first drug treatment option for certain patients with OSA [1]."
+          "text": "On December 20, 2024, the FDA approved tirzepatide for moderate to severe obstructive sleep apnea (OSA) in adults with obesity. The agency described it as the first drug treatment option for certain patients with OSA [1]."
         },
         {
           "t": "h2",
@@ -1983,7 +1983,7 @@
         },
         {
           "t": "p",
-          "text": "Heart failure with preserved ejection fraction (HFpEF) is closely linked with obesity. SUMMIT, led by Packer and colleagues, randomized 731 adults with HFpEF and obesity to once-weekly tirzepatide or placebo, with a median follow-up of 104 weeks [1][2]."
+          "text": "Heart failure with preserved ejection fraction (HFpEF) is closely linked with obesity. SUMMIT, led by Packer and colleagues, randomized 731 adults with HFpEF and obesity to tirzepatide or placebo, with a median follow-up of 104 weeks [1][2]."
         },
         {
           "t": "h2",
@@ -3042,7 +3042,7 @@
     },
     {
       "slug": "glutathione-oral-randomized-controlled-trial-body-stores",
-      "title": "Six-month randomized trial finds oral glutathione raises body glutathione stores",
+      "title": "Six-month randomized trial measures glutathione levels across blood and buccal cells",
       "dek": "A double-blind, placebo-controlled study in the European Journal of Nutrition measured glutathione in blood, red cells, lymphocytes and buccal cells.",
       "date": "2026-12-18",
       "topic": "clinical",
@@ -3051,7 +3051,7 @@
       ],
       "keyFindings": [
         "54 non-smoking adults took part in a 6-month randomized, double-blind, placebo-controlled trial [1].",
-        "In the higher-intake group, glutathione rose 30% to 35% in blood compartments and 260% in buccal cells at 6 months [1].",
+        "In the higher-level study arm, glutathione rose 30% to 35% in blood compartments and 260% in buccal cells at 6 months [1].",
         "Levels returned to baseline after a one-month washout [1]."
       ],
       "body": [
@@ -3061,7 +3061,7 @@
         },
         {
           "t": "p",
-          "text": "Glutathione is the most abundant non-protein thiol in cells and a central part of antioxidant defense [2]. Because it is a tripeptide, researchers had long questioned whether oral intake could raise glutathione levels in the body. Richie and colleagues designed a controlled trial to measure it directly [1]."
+          "text": "Glutathione is the most abundant non-protein thiol in cells and a central part of antioxidant defense [2]. Because it is a tripeptide, researchers had long questioned whether glutathione given by mouth could change tissue glutathione levels. Richie and colleagues designed a controlled trial to measure it directly [1]."
         },
         {
           "t": "h2",
@@ -3069,7 +3069,7 @@
         },
         {
           "t": "p",
-          "text": "The six-month, randomized, double-blind, placebo-controlled trial enrolled 54 non-smoking adults, assigned to placebo or one of two intake levels. Glutathione was measured in whole blood, erythrocytes, plasma, lymphocytes and buccal cells at one, three and six months [1]."
+          "text": "The six-month, randomized, double-blind, placebo-controlled trial enrolled 54 non-smoking adults, assigned to placebo or one of two study arms. Glutathione was measured in whole blood, erythrocytes, plasma, lymphocytes and buccal cells at one, three and six months [1]."
         },
         {
           "t": "h2",
@@ -3077,7 +3077,7 @@
         },
         {
           "t": "p",
-          "text": "Glutathione rose in a dose- and time-dependent way. At six months, the higher-intake group showed increases of 30% to 35% in erythrocytes, plasma and lymphocytes and 260% in buccal cells. The ratio of oxidized to reduced glutathione in blood fell in both groups, and levels returned to baseline after a one-month washout [1]."
+          "text": "Glutathione rose over time, more so in the higher-level arm. At six months, that arm showed increases of 30% to 35% in erythrocytes, plasma and lymphocytes and 260% in buccal cells. The ratio of oxidized to reduced glutathione in blood fell in both groups, and levels returned to baseline after a one-month washout [1]."
         },
         {
           "t": "p",
