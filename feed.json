@@ -1,6 +1,291 @@
 {
  "posts": [
   {
+   "slug": "nmn-nad-plus-bone-marrow-stromal-cells-osteogenic-samp6-mice-2026",
+   "title": "NMN raises NAD+ and boosts bone-forming activity in cells from an age-related osteoporosis mouse model",
+   "dek": "A December 2026 study from Aichi Gakuin University reports that nicotinamide mononucleotide increased NAD+ levels, collagen accumulation and mineralization in bone marrow stromal cells from senescence-accelerated SAMP6 mice.",
+   "date": "2026-12-24",
+   "topic": "mechanisms",
+   "compounds": [
+    "nad-plus"
+   ],
+   "keyFindings": [
+    "Nicotinamide mononucleotide (NMN), an NAD+ precursor, raised total NAD+/NADH in bone marrow stromal cells from SAMP6 mice [1].",
+    "Alkaline phosphatase activity, an early marker of bone formation, rose on days 3 and 7, and collagen accumulation increased across the culture period [1].",
+    "Mineralized area on day 14 was about 24% with NMN versus about 6% in controls, roughly a 4.2-fold difference [1]."
+   ],
+   "stats": [
+    {
+     "value": "4.2×",
+     "label": "Mineralized area vs control, day 14"
+    },
+    {
+     "value": "Dec 18, 2026",
+     "label": "Published"
+    }
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "The model"
+    },
+    {
+     "t": "p",
+     "text": "SAMP6 is a senescence-accelerated mouse strain used to study age-related osteoporosis. Researchers in the School of Dentistry at Aichi Gakuin University in Nagoya, Japan, isolated bone marrow stromal cells from six male SAMP6 mice and grew them under bone-forming conditions, with or without NMN for the first week of culture [1]."
+    },
+    {
+     "t": "h2",
+     "text": "What the study found"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Total NAD+/NADH was higher in the NMN group [1].",
+      "Cellular metabolic activity was higher on days 7 and 11 [1].",
+      "Alkaline phosphatase activity was higher on days 3 and 7, with no difference by day 11 [1].",
+      "Collagen accumulation, measured by Sirius Red staining, was higher across the culture period [1].",
+      "On day 14, mineralized area was 24.03% in the NMN group versus 5.77% in controls [1]."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "Why it matters for NAD+ research"
+    },
+    {
+     "t": "p",
+     "text": "The authors conclude that, in vitro, NMN enhanced bone-forming indices from early differentiation through mineralization. The study adds bone-forming cells to the list of aged cell types in which NAD+ precursors are being examined [1]."
+    },
+    {
+     "t": "p",
+     "text": "The authors list clear limits: the work was done in cultured cells only, used three pooled cell samples from male mice, and did not measure gene expression or SIRT1 activity, so the mechanism remains open. The full paper is open access [1][2]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Hotta H, Kondo H, Ozeki H, Kimoto S, Yamaguchi D. Effects of nicotinamide mononucleotide on osteogenic differentiation and mineralization of bone marrow stromal cells from senescence-accelerated mouse prone 6. Dent J. 2026;14(12):840.",
+     "url": "https://www.mdpi.com/2304-6767/14/12/840"
+    },
+    {
+     "label": "DOI record for the same study.",
+     "url": "https://doi.org/10.3390/dj14120840"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "mots-c-apoe4-mice-age-related-metabolic-deficits-usc-2026",
+   "title": "MOTS-c improves age-related metabolic measures in APOE4 mice, USC researchers report",
+   "dek": "In a December 2026 conference abstract, University of Southern California researchers report that six months of the mitochondrial peptide MOTS-c reduced age-related body-weight gain and improved glucose clearance in male APOE4 knock-in mice.",
+   "date": "2026-12-24",
+   "topic": "mechanisms",
+   "compounds": [
+    "mots-c"
+   ],
+   "keyFindings": [
+    "Middle-aged APOE3 and APOE4 knock-in mice received systemic MOTS-c or vehicle for six months [1].",
+    "In male mice, MOTS-c reduced age-related body-weight gain, most clearly in APOE4 mice [1].",
+    "Male APOE4 mice given MOTS-c cleared glucose better, which the authors read as improved insulin sensitivity [1]."
+   ],
+   "stats": [
+    {
+     "value": "6 months",
+     "label": "Study period in mice"
+    },
+    {
+     "value": "Dec 4, 2026",
+     "label": "Published abstract"
+    }
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "The question"
+    },
+    {
+     "t": "p",
+     "text": "APOE4 knock-in mice carry a human gene variant studied in Alzheimer's disease research. A team at the Leonard Davis School of Gerontology at the University of Southern California tested whether MOTS-c, a mitochondrial-derived peptide, affects age-related deficits in these mice [1]."
+    },
+    {
+     "t": "h2",
+     "text": "The study design"
+    },
+    {
+     "t": "p",
+     "text": "Twelve-month-old male and female mice carrying human APOE3 or APOE4 received systemic MOTS-c or vehicle for six months. The team measured glucose and insulin tolerance, body composition, lipid profiles, learning and memory, and tissue markers related to metabolism and Alzheimer's disease [1]."
+    },
+    {
+     "t": "h2",
+     "text": "Early results"
+    },
+    {
+     "t": "list",
+     "items": [
+      "In male mice, MOTS-c reduced age-related body-weight gain, with the clearest effect in APOE4 mice [1].",
+      "Male APOE4 mice treated with MOTS-c showed improved glucose clearance, consistent with better insulin sensitivity [1].",
+      "Effects in male APOE3 mice and in females of both genotypes were described as qualitatively similar but less robust [1]."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "What comes next"
+    },
+    {
+     "t": "p",
+     "text": "This is a conference abstract published in the journal Alzheimer's & Dementia. The authors describe the data as preliminary, with analyses ongoing and mechanisms still being characterized [1]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Wu S, Lee C, Pike C. The mitochondrial-derived peptide MOTS-c improves age-related deficits in APOE4 mice. Alzheimers Dement. 2026;22(Suppl 1):e002858.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13837523/"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "nmn-nad-plus-lens-stiffness-metabolic-syndrome-mice-gut-microbiota-2026",
+   "title": "NMN reduces lens stiffening in mice with diet-induced metabolic syndrome",
+   "dek": "A randomized mouse study from Sun Yat-sen University's Zhongshan Ophthalmic Center reports that nicotinamide mononucleotide lowered lens stiffness and raised lens NAD+, with gut microbes playing a modest supporting role.",
+   "date": "2026-12-24",
+   "topic": "mechanisms",
+   "compounds": [
+    "nad-plus"
+   ],
+   "keyFindings": [
+    "Lens stiffness was about 17.9 kPa in metabolic-syndrome mice versus 7.4 kPa in controls [1].",
+    "NMN lowered it to 14.8 and 11.9 kPa in its two study arms, and raised lens NAD+ and fecal butyrate [1].",
+    "Path analysis found most of the effect was direct, with the gut-microbe route a modest component [1]."
+   ],
+   "stats": [
+    {
+     "value": "96",
+     "label": "Mice randomized"
+    },
+    {
+     "value": "17.9 → 11.9 kPa",
+     "label": "Lens stiffness, higher NMN arm"
+    }
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "The question"
+    },
+    {
+     "t": "p",
+     "text": "The eye's lens gradually stiffens, and metabolic stress may speed the process. Researchers at the Zhongshan Ophthalmic Center of Sun Yat-sen University in Guangzhou asked whether NMN, a precursor of the coenzyme NAD+, could counter diet-driven lens stiffening in mice, and whether gut microbes were involved [1]."
+    },
+    {
+     "t": "h2",
+     "text": "The study design"
+    },
+    {
+     "t": "p",
+     "text": "Ninety-six male and female mice were randomized into eight groups of twelve. Most were fed a high-fat, high-sucrose diet to induce metabolic syndrome. Groups included two NMN arms, antibiotic depletion of gut microbes with or without NMN, and two fecal microbiota transfer arms. Lens stiffness was measured at week 16 [1]."
+    },
+    {
+     "t": "h2",
+     "text": "What the study found"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Metabolic-syndrome mice had stiffer lenses than controls: about 17.9 kPa versus 7.4 kPa [1].",
+      "NMN lowered stiffness to 14.8 kPa and 11.9 kPa in its two arms; the larger reduction was 6.0 kPa compared with untreated metabolic-syndrome mice [1].",
+      "NMN raised lens NAD+ and fecal butyrate. Depleting gut microbes weakened the response, and microbes transferred from NMN-treated donors partly shifted recipients toward the NMN profile [1].",
+      "Path analysis attributed most of the effect to a direct NMN route, with the butyrate-NAD+ microbial route a modest component [1]."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "Limits the authors note"
+    },
+    {
+     "t": "p",
+     "text": "Stiffness was measured on isolated lenses, so it is an apparent value rather than a test of focusing function. The authors caution that the results should not be extended to human eye conditions without translational work. The full paper is open access [1][2]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Feng Q, Song W, Wei L, Liu Q. Nicotinamide mononucleotide reduces metabolic-syndrome-associated lens stiffening and gut microbiota-metabolic-ocular changes in mice. Front Microbiol. 2026;17:1939489.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13771116/"
+    },
+    {
+     "label": "DOI record for the same study.",
+     "url": "https://doi.org/10.3389/fmicb.2026.1939489"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "thymosin-beta-4-colitis-intestinal-fibrosis-mineralocorticoid-receptor-mice-2026",
+   "title": "Thymosin β4 protects against colitis and intestinal fibrosis in mice, 2026 study finds",
+   "dek": "Researchers at Shanxi Medical University report that mice lacking thymosin β4 were more vulnerable to experimental colitis, and that recombinant thymosin β4 reduced inflammation and fibrosis by dampening mineralocorticoid receptor signaling.",
+   "date": "2026-12-24",
+   "topic": "mechanisms",
+   "compounds": [
+    "tb-500"
+   ],
+   "keyFindings": [
+    "Mice lacking the Tmsb4x gene, which encodes thymosin β4, were markedly more susceptible to experimental colitis [1].",
+    "Recombinant human thymosin β4 improved survival and reduced epithelial injury and inflammatory cytokines in both prevention and treatment models [1].",
+    "It also reduced fibrosis markers and collagen I deposition, linked to suppressed mineralocorticoid receptor (NR3C2) signaling [1]."
+   ],
+   "stats": [
+    {
+     "value": "2",
+     "label": "Colitis models tested"
+    },
+    {
+     "value": "Open access",
+     "label": "Molecular Biomedicine"
+    }
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "Background"
+    },
+    {
+     "t": "p",
+     "text": "Thymosin β4 is a highly conserved peptide with established roles in tissue repair and immune regulation. TB-500 is a synthetic fragment of it studied in preclinical research. A team led from Shanxi Medical University in Taiyuan, with the Academy of Military Medical Sciences in Beijing, examined its role in intestinal inflammation [1]."
+    },
+    {
+     "t": "h2",
+     "text": "What the study found"
+    },
+    {
+     "t": "list",
+     "items": [
+      "TMSB4X, the gene for thymosin β4, was expressed at lower levels in colon tissue from people with inflammatory bowel disease, an association from tissue data [1].",
+      "Mice engineered to lack Tmsb4x were markedly more susceptible to colitis induced by dextran sulfate sodium (DSS) [1].",
+      "In both prevention and treatment colitis models, recombinant human thymosin β4 improved survival, limited body-weight decline, reduced epithelial injury and lowered inflammatory cytokines [1].",
+      "It reduced fibrosis-associated markers and collagen I deposition [1].",
+      "Transcriptomics showed it partly restored DSS-induced gene changes and suppressed mineralocorticoid receptor signaling, supported by reporter assays and target-gene analysis [1]."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "Why it matters for thymosin research"
+    },
+    {
+     "t": "p",
+     "text": "The study presents thymosin β4 as an endogenous protective factor in the gut and points to a specific receptor pathway behind its anti-fibrotic effect. The work used full-length recombinant thymosin β4 in mice, not the shorter TB-500 fragment [1][2]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Zhao TR, Hu EB, Wang MW, et al. Recombinant human thymosin β4 ameliorates experimental colitis and intestinal fibrosis through suppression of mineralocorticoid receptor signaling. Mol Biomed. 2026;7:140.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13481925/"
+    },
+    {
+     "label": "DOI record for the same study.",
+     "url": "https://doi.org/10.1186/s43556-026-00539-9"
+    }
+   ],
+   "readMin": 2
+  },
+  {
    "slug": "mots-c-mitochondria-er-contacts-skeletal-muscle-cigarette-smoke-mice-metabolism-2026",
    "title": "MOTS-c protects mitochondria-ER contacts in muscle exposed to cigarette smoke, 2026 study finds",
    "dek": "A study in Metabolism reports that the mitochondrial peptide MOTS-c binds the fusion protein MFN2, keeps contact sites between mitochondria and the endoplasmic reticulum intact, and limits muscle fibre atrophy in smoke-exposed mice and muscle cells.",
