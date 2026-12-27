@@ -1,6 +1,349 @@
 {
  "posts": [
   {
+   "slug": "exercise-intensity-hippocampal-mots-c-memory-aging-rat-model-2026",
+   "title": "Exercise restores hippocampal MOTS-c and memory in an aging rat model",
+   "dek": "A December 2026 study in Aging Brain compared three running protocols in rats with D-galactose-induced aging and found that all of them raised hippocampal levels of the mitochondrial peptide MOTS-c and improved spatial memory.",
+   "date": "2026-12-26",
+   "topic": "mechanisms",
+   "compounds": [
+    "mots-c"
+   ],
+   "keyFindings": [
+    "D-galactose aging lowered hippocampal MOTS-c below every other group, and all three exercise protocols raised it [1].",
+    "Moderate continuous and high-intensity interval running gave higher MOTS-c levels than sprint interval running [1].",
+    "Exercised rats found the hidden platform far faster: about 16 seconds on day 3 versus 51 seconds for unexercised aging-model rats [1]."
+   ],
+   "stats": [
+    {
+     "value": "35",
+     "label": "Rats in 5 groups"
+    },
+    {
+     "value": "8 wk",
+     "label": "Training period"
+    }
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "The study"
+    },
+    {
+     "t": "p",
+     "text": "MOTS-c is a peptide encoded in mitochondrial DNA that has been linked to exercise in earlier work. Researchers at Islamic Azad University and the University of Isfahan in Iran asked how exercise intensity affects MOTS-c in the hippocampus, a brain region central to memory, in rats with D-galactose-induced aging [1]."
+    },
+    {
+     "t": "p",
+     "text": "Thirty-five male rats were split into five groups of seven: controls, an untrained aging-model group, and aging-model groups trained with moderate continuous running, high-intensity interval running or sprint interval running, five sessions a week for eight weeks. Memory was then tested in a Morris water maze [1]."
+    },
+    {
+     "t": "h2",
+     "text": "What the study found"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Hippocampal MOTS-c was lowest in the untrained aging-model group, which differed from every other group [1].",
+      "Moderate continuous and high-intensity interval running produced higher MOTS-c than sprint interval running; the first two did not differ from each other [1].",
+      "On day 3 of maze training, escape times were about 16 seconds in the interval and sprint groups versus 51 seconds in untrained aging-model rats [1].",
+      "In the probe trial, sprint-trained rats spent as much time in the target quadrant as controls [1]."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "A careful reading"
+    },
+    {
+     "t": "p",
+     "text": "Across all rats, higher MOTS-c went with better memory. Once group membership was accounted for, MOTS-c was no longer a significant predictor, so the study shows exercise restoring both MOTS-c and memory rather than proving one causes the other. The authors also note the male-only design and groups of seven. The full paper is open access [1]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Alizade S, Faramarzi M. Impact of exercise intensity on hippocampal MOTS-c levels and cognition in a D-galactose-induced aging-like model. Aging Brain. 2026;11:100178.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13889433/"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "mots-c-nrf2-lung-ischemia-reperfusion-injury-mice-faseb-2026",
+   "title": "MOTS-c protects the lung from ischemia-reperfusion injury through Nrf2, FASEB study reports",
+   "dek": "Researchers at Jiangnan University and Wuxi People's Hospital report that MOTS-c reduced lung ischemia-reperfusion damage in mice and lung endothelial cells, and that the protection depended on the Nrf2 antioxidant pathway.",
+   "date": "2026-12-26",
+   "topic": "mechanisms",
+   "compounds": [
+    "mots-c"
+   ],
+   "keyFindings": [
+    "Pretreatment with MOTS-c reduced lung ischemia-reperfusion injury in mice and in cultured lung endothelial cells [1].",
+    "Blocking MOTS-c made the injury worse [1].",
+    "The protective effect depended on the Nrf2 antioxidant pathway [1]."
+   ],
+   "stats": [
+    {
+     "value": "Dec 1, 2026",
+     "label": "Published"
+    },
+    {
+     "value": "Nrf2",
+     "label": "Pathway required"
+    }
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "The question"
+    },
+    {
+     "t": "p",
+     "text": "Lung ischemia-reperfusion injury is tissue damage that occurs when blood flow returns after a period of interruption. A team from the Wuxi School of Medicine at Jiangnan University and Wuxi People's Hospital studied whether mitohormesis, the adaptive stress response driven by mitochondria, protects the lung through the mitochondrial peptide MOTS-c [1]."
+    },
+    {
+     "t": "h2",
+     "text": "What the study found"
+    },
+    {
+     "t": "list",
+     "items": [
+      "In mice and in cultured lung endothelial cells, MOTS-c pretreatment reduced ischemia-reperfusion damage [1].",
+      "Blocking MOTS-c worsened the injury, pointing to a protective role for the endogenous peptide [1].",
+      "The protection depended on Nrf2, a transcription factor that controls antioxidant defenses [1].",
+      "In clinical samples, serum levels of mitochondrial stress-hormone proteins were lower in people with this injury and tracked with lung function, an observational association [1]."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "Where it fits"
+    },
+    {
+     "t": "p",
+     "text": "The Nrf2 link matches a June 2026 review of MOTS-c in lung disease, which described protective effects through AMPK and NRF2 signaling in acute lung injury models [2]. The new study adds ischemia-reperfusion to that list. The work is preclinical, and the full paper is in the FASEB Journal [1]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Sun J, Xu H, Li S, et al. Mitohormesis alleviates lung ischemia-reperfusion injury via MOTS-c/Nrf2 pathway. FASEB J. 2026;40(24):e72518.",
+     "url": "https://doi.org/10.1096/fj.202603199r"
+    },
+    {
+     "label": "Amado CA, et al. MOTS-c in inflammatory lung disease: a review. J Transl Med. 2026;24:1031.",
+     "url": "https://doi.org/10.1186/s12967-026-08398-2"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "ghk-cu-alginate-coating-fibroblasts-antibacterial-wound-dressing-research-2026",
+   "title": "GHK-Cu alginate coating supports skin fibroblasts and modestly slows bacteria in lab tests",
+   "dek": "Researchers at the Polish Academy of Sciences and the University of Warsaw built an alginate layer carrying the copper peptide GHK-Cu and report smoother surfaces, good fibroblast compatibility and a small antibacterial effect, as groundwork for wound-dressing research.",
+   "date": "2026-12-25",
+   "topic": "analytical",
+   "compounds": [
+    "ghk-cu"
+   ],
+   "keyFindings": [
+    "Adding GHK-Cu made the alginate surface smoother, with maximum roughness falling from about 25 nm to about 7 nm [1].",
+    "The GHK-Cu coating reduced E. coli growth by about 22% versus control and B. subtilis growth by up to 11% [1].",
+    "Human dermal fibroblast metabolic activity recovered to about 90% by day 10, above the 70% ISO 10993-5 threshold for biocompatibility [1]."
+   ],
+   "stats": [
+    {
+     "value": "~90%",
+     "label": "Fibroblast activity at day 10"
+    },
+    {
+     "value": "Nov 18, 2026",
+     "label": "Published"
+    }
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "The idea"
+    },
+    {
+     "t": "p",
+     "text": "Alginate, a polymer from brown algae, is widely used in wound-dressing materials. A team from the Nalecz Institute of Biocybernetics and Biomedical Engineering of the Polish Academy of Sciences and the University of Warsaw incorporated GHK-Cu, the copper complex of the tripeptide glycyl-histidyl-lysine, into calcium-crosslinked alginate coatings and characterized them in the lab [1]."
+    },
+    {
+     "t": "h2",
+     "text": "What the study found"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Surface: atomic force microscopy showed GHK-Cu made the coatings smoother, with maximum roughness dropping from about 25 nm for plain alginate to about 7 nm at the highest GHK-Cu level [1].",
+      "Bacteria: the GHK-Cu coating reduced E. coli viability by about 22% compared with control and about 10% compared with plain alginate, and reduced B. subtilis growth by up to 11% [1].",
+      "Fibroblasts: human dermal fibroblasts grown on the coatings dipped in metabolic activity early, then recovered to about 90% by day 10, above the 70% ISO 10993-5 threshold. Cell viability at 72 hours did not differ between coatings [1].",
+      "Cell markers: GHK-Cu coatings raised the share of fibroblasts expressing CD44 and CD26 at 72 hours compared with plain alginate [1]."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "Where it fits"
+    },
+    {
+     "t": "p",
+     "text": "Delivery and stability are central themes in GHK-Cu research, and a 2026 translational review mapped hydrogels and similar carriers as ways to hold the peptide at a tissue surface [2]. This study adds a simple alginate layer to that toolkit [1]."
+    },
+    {
+     "t": "p",
+     "text": "The authors stress that the work is in vitro only, with one fibroblast line, two bacterial strains and small sample sizes, and that animal or tissue studies are needed to judge wound-healing performance [1]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Lipko A, Kwiatkowska A, Grzeczkowicz A, et al. A bioactive alginate polyelectrolyte layer incorporating GHK-Cu: characterization in vitro for potential wound-healing applications. Membranes. 2026;16(11):392.",
+     "url": "https://www.mdpi.com/2077-0375/16/11/392"
+    },
+    {
+     "label": "Mateescu DM, et al. GHK-Cu as a bioactive metallopeptide and drug-delivery cargo: a translational roadmap. Pharmaceutics. 2026;18(9):1077.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13610439/"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "mots-c-granulosa-cells-oocytes-mitochondrial-bioenergetics-ovarian-aging-2026",
+   "title": "MOTS-c boosts mitochondrial energy output in aging granulosa cells and mouse oocytes",
+   "dek": "Researchers at Kaohsiung Veterans General Hospital report that the mitochondrial peptide MOTS-c increased ATP-linked respiration in an aging-associated granulosa cell model and improved maturation markers in oocytes from aged mice in culture.",
+   "date": "2026-12-25",
+   "topic": "mechanisms",
+   "compounds": [
+    "mots-c"
+   ],
+   "keyFindings": [
+    "In aging-associated HGL5 granulosa cells, MOTS-c increased mitochondrial mass, ATP-linked and maximal respiration and spare respiratory capacity, without raising reactive oxygen species [1].",
+    "It raised levels of proteins tied to antioxidant defense, mitochondrial transport and cell junctions, including NRF2, ZO-1 and E-cadherin [1].",
+    "Oocytes from aged mice treated in culture showed higher polar body extrusion and lower oxidative stress signals, though still below young-mouse levels [1]."
+   ],
+   "stats": [
+    {
+     "value": "Ex vivo",
+     "label": "Cell and oocyte culture"
+    },
+    {
+     "value": "Open access",
+     "label": "Reproduction & Fertility"
+    }
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "The question"
+    },
+    {
+     "t": "p",
+     "text": "Granulosa cells surround and support developing oocytes, and their mitochondrial function declines with ovarian aging. A team in the Department of Obstetrics and Gynecology at Kaohsiung Veterans General Hospital in Taiwan tested whether MOTS-c, a peptide encoded in mitochondrial DNA, could counter these changes in laboratory models [1]."
+    },
+    {
+     "t": "h2",
+     "text": "What the study found"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Energy output: in an aging-associated HGL5 granulosa cell model, Seahorse analysis showed MOTS-c increased ATP-linked respiration, maximal respiration and spare respiratory capacity and reduced proton leak, with basal respiration unchanged [1].",
+      "Oxidative balance: mitochondrial mass and ATP-associated signals rose without an increase in cellular or mitochondrial reactive oxygen species [1].",
+      "Metabolic remodeling: MOTS-c shifted expression of enzymes involved in glycolysis, lactate-pyruvate handling and the TCA cycle [1].",
+      "Structural proteins: levels of NRF2, phosphorylated AIFM1, RHOT1, KIF5B, ZO-1, E-cadherin, phosphorylated FAK and AMH increased [1].",
+      "Oocytes: oocytes from aged mice treated in culture showed more first polar body extrusion, higher mitochondrial signals and lower oxidative stress signals, though outcomes stayed below those of young mice [1].",
+      "Datasets: reanalysis of public folliculogenesis and nonhuman primate ovarian aging datasets showed a young-enriched trend in the MOTS-c-associated metabolic program [1]."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "Context"
+    },
+    {
+     "t": "p",
+     "text": "The study adds ovarian cells to the tissues in which MOTS-c is being examined for effects on mitochondrial bioenergetics. The authors note the work was done in cell culture and with mouse oocytes ex vivo, and did not examine fertilization or embryo development, so further research is needed [1][2]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Tsui KH, Cheng SH, Lin LT, et al. The mitochondrial-derived peptide MOTS-c improves bioenergetics in aging-associated granulosa cells and oocytes. Reprod Fertil. 2026;7(4):RAF260161.",
+     "url": "https://doi.org/10.1530/raf-26-0161"
+    },
+    {
+     "label": "Full text of the same study in PubMed Central (PMC13726400).",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13726400/"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "thymosin-alpha-1-cathelicidin-hybrid-peptide-lps-endotoxin-tlr4-2026",
+   "title": "Hybrid peptide built from thymosin α1 and cathelicidin neutralizes endotoxin in preclinical tests",
+   "dek": "Researchers combined a fragment of thymosin α1 with the endotoxin-binding region of chicken cathelicidin-2. The hybrid neutralized bacterial LPS better than either parent peptide, lasted longer in plasma and reduced inflammation and liver injury in vivo.",
+   "date": "2026-12-25",
+   "topic": "mechanisms",
+   "compounds": [
+    "thymosin-alpha-1"
+   ],
+   "keyFindings": [
+    "The hybrid peptide, CTHP, neutralized LPS significantly better than either parent peptide, reaching about 90% neutralization [1].",
+    "Its plasma half-life ex vivo was 85 to 90 minutes, longer than either parent, with greater resistance to enzymatic breakdown [1].",
+    "In vivo it reduced LPS-induced liver injury and lowered TNF-α, IL-6 and IL-1β, with evidence of TLR4/MD-2 interaction and reduced NF-κB signaling [1]."
+   ],
+   "stats": [
+    {
+     "value": "85–90 min",
+     "label": "Plasma half-life, ex vivo"
+    },
+    {
+     "value": "~90%",
+     "label": "LPS neutralization"
+    }
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "The design"
+    },
+    {
+     "t": "p",
+     "text": "Bacterial lipopolysaccharide (LPS) drives inflammation through the TLR4/MD-2 receptor complex. A team from China Agricultural University, Yangzhou University, Muhammad Nawaz Shareef University of Agriculture and Kiel University joined residues 1 to 15 of chicken cathelicidin-2 (CATH-2), which binds endotoxin, with residues 1 to 9 of thymosin α1, an immunomodulatory fragment, to create a hybrid called CTHP [1]."
+    },
+    {
+     "t": "h2",
+     "text": "What the study found"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Structure: CTHP formed an amphipathic alpha-helix with strong positive charge, at over 98.5% purity and a mass matching its theoretical value of about 3148.7 Da [1].",
+      "Endotoxin neutralization: CTHP neutralized LPS significantly better than CATH-2 or the thymosin α1 fragment alone, reaching about 90% neutralization [1].",
+      "Compatibility: hemolysis stayed under 15%, and LDH release from RAW 264.7 macrophages was reduced [1].",
+      "Stability: plasma half-life ex vivo was 85 to 90 minutes, longer than either parent peptide [1].",
+      "In vivo: CTHP reduced LPS-induced liver injury, lowering serum ALT and AST and improving histology, and suppressed TNF-α, IL-6 and IL-1β [1].",
+      "Mechanism: docking and surface plasmon resonance indicated binding to TLR4/MD-2, and western blots showed reduced activation of the NF-κB pathway [1]."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "Why it matters for thymosin research"
+    },
+    {
+     "t": "p",
+     "text": "Thymosin α1 is a 28-amino-acid thymic peptide whose synthetic form is approved in more than 35 countries [2]. This study shows one of its fragments being used as a building block in engineered hybrid peptides. The authors call for further study of the hybrid in models of endotoxin-driven inflammation [1]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Ahmad B, Khurshid K, Tang Y, et al. A bioengineered CATH-2 (1-15)-Ta1 (1-9) hybrid peptide attenuates LPS-induced inflammation and oxidative stress through LPS neutralization and TLR4/MD-2 modulation. Front Immunol. 2026;17:1941644.",
+     "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1941644/abstract"
+    },
+    {
+     "label": "Dominari A, et al. Thymosin alpha 1: a comprehensive review of the literature. World J Virol. 2020;9(5):67-78.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7747025/"
+    }
+   ],
+   "readMin": 2
+  },
+  {
    "slug": "nmn-nad-plus-bone-marrow-stromal-cells-osteogenic-samp6-mice-2026",
    "title": "NMN raises NAD+ and boosts bone-forming activity in cells from an age-related osteoporosis mouse model",
    "dek": "A December 2026 study from Aichi Gakuin University reports that nicotinamide mononucleotide increased NAD+ levels, collagen accumulation and mineralization in bone marrow stromal cells from senescence-accelerated SAMP6 mice.",
