@@ -1,6 +1,145 @@
 {
  "posts": [
   {
+   "slug": "nmrk2-nad-plus-salvage-cardiomyocyte-proliferation-heart-regeneration-mice-cell-stem-cell-2026",
+   "title": "NAD+ salvage enzyme NMRK2 drives heart regeneration in mice, Cell Stem Cell study finds",
+   "dek": "Researchers at Sun Yat-sen University and Shenzhen Bay Laboratory report that NAD+ made through the NMRK2 salvage route is needed for neonatal mouse hearts to regenerate, and that restoring the pathway in adult mice supported heart muscle cell proliferation after injury.",
+   "date": "2026-12-27",
+   "topic": "mechanisms",
+   "compounds": [
+    "nad-plus"
+   ],
+   "keyFindings": [
+    "NAD+ produced through the NMRK2 salvage pathway was required for heart regeneration in neonatal mice [1].",
+    "This NAD+ fuels acetylation of MEF2 transcription factors, which switch on pro-regenerative genes [1].",
+    "In adult mice after myocardial infarction, nicotinamide riboside combined with NMRK2 reactivation promoted cardiomyocyte proliferation and functional recovery [1]."
+   ],
+   "stats": [
+    {
+     "value": "Dec 22, 2026",
+     "label": "Published online"
+    },
+    {
+     "value": "Cell Stem Cell",
+     "label": "Journal"
+    }
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "The question"
+    },
+    {
+     "t": "p",
+     "text": "Newborn mouse hearts can regenerate after injury, but adult hearts largely cannot, because adult cardiomyocytes rarely divide. A team led from the Zhongshan School of Medicine at Sun Yat-sen University and Shenzhen Bay Laboratory asked what role NAD+ metabolism plays in that difference [1]."
+    },
+    {
+     "t": "h2",
+     "text": "What the study found"
+    },
+    {
+     "t": "list",
+     "items": [
+      "NMRK2, an enzyme that converts nicotinamide riboside (NR) into a precursor of NAD+, was required for heart regeneration in neonatal mice [1].",
+      "The NAD+ made through this salvage route fueled acetylation of MEF2 transcription factors, which in turn activated pro-regenerative genes in heart muscle cells [1].",
+      "In adult mice after myocardial infarction, combining NR with reactivation of NMRK2 promoted cardiomyocyte proliferation and improved functional recovery [1]."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "Why it matters for NAD+ research"
+    },
+    {
+     "t": "p",
+     "text": "The study ties a specific NAD+ production route to an epigenetic switch that controls whether heart muscle cells re-enter the cell cycle. It follows other 2026 mouse work linking NAD+ precursors to heart function, including a Barth syndrome model in which NR restored cardiac function [1][2]."
+    },
+    {
+     "t": "p",
+     "text": "The work was done in mice. The paper appears in Cell Stem Cell [1]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Ji X, Li B, Wei Y, et al. NMRK2-dependent NAD+ salvage promotes cardiomyocyte proliferation and heart regeneration. Cell Stem Cell. 2026.",
+     "url": "https://doi.org/10.1016/j.stem.2026.11.014"
+    },
+    {
+     "label": "Passadouro AS, et al. Nicotinamide riboside treatment restores cardiac function in a Barth syndrome mouse model. Life Sci Alliance. 2026;10:e202603950.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13845515/"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "tb-500-metabolite-ac-lk-prodrug-mechanism-wound-healing-endothelial-2026",
+   "title": "TB-500 may work as a prodrug: its main metabolite Ac-LK outperforms it in lab and wound tests",
+   "dek": "A study in Biomaterials Research reports that N-acetyl-leucyl-lysine (Ac-LK), the main breakdown product of TB-500, was more active than the parent peptide across enzyme, endothelial cell and mouse wound-healing tests, supporting a prodrug model.",
+   "date": "2026-12-27",
+   "topic": "analytical",
+   "compounds": [
+    "tb-500"
+   ],
+   "keyFindings": [
+    "In cell culture, Ac-LK was undetectable at the start, dominant by 12 hours and exceeded TB-500 by 24 hours [1].",
+    "Ac-LK showed stronger endothelial-cell migration, barrier-stabilizing and protective effects than TB-500, and altered more proteins [1].",
+    "In a mouse wound model, closure at day 14 was 86.3% with Ac-LK, 81.8% with TB-500 and 65.6% in controls [1]."
+   ],
+   "stats": [
+    {
+     "value": "86.3%",
+     "label": "Wound closure, day 14 (Ac-LK)"
+    },
+    {
+     "value": "46 vs 24",
+     "label": "Proteins changed, Ac-LK vs TB-500"
+    }
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "The question"
+    },
+    {
+     "t": "p",
+     "text": "TB-500 is a synthetic fragment of thymosin β4 studied in preclinical research. A team from the Korea Institute of Science and Technology and King Fahd University of Petroleum & Minerals asked whether TB-500 itself, or what it breaks down into, carries its activity [1]."
+    },
+    {
+     "t": "h2",
+     "text": "What the study found"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Metabolism: in cultured fibroblasts, N-acetyl-leucyl-lysine (Ac-LK) was absent at first, became the dominant form by 12 hours and exceeded TB-500 by 24 hours [1].",
+      "Enzyme assays: Ac-LK inhibited the SARS-CoV-2 main protease more strongly than TB-500, with a lower inhibition constant (23.6 versus 84.7 micromolar) and tighter binding [1].",
+      "Endothelial cells: Ac-LK gave stronger pro-migratory and barrier-stabilizing effects and better protection against hypoxia-reoxygenation injury in stem cell-derived endothelial cells [1].",
+      "Proteomics: Ac-LK changed 46 proteins (36 up, 10 down) versus 24 for TB-500 (18 up, 6 down) [1].",
+      "Mouse wounds: day-14 closure was 86.3% with Ac-LK, 81.8% with TB-500 and 65.6% in controls, and both increased CD31-marked vessel formation about 1.8-fold [1].",
+      "Compatibility: red blood cell hemolysis stayed under 5% across the range tested [1]."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "Why it matters"
+    },
+    {
+     "t": "p",
+     "text": "The results suggest that much of TB-500's activity in these models may come from its metabolite, which matters for how studies interpret TB-500 results and design analogs [1]."
+    },
+    {
+     "t": "p",
+     "text": "The authors describe the prodrug model as supported rather than proven. The mouse study used four animals per group and one wound model, and they call for work with metabolically stable TB-500 analogs to confirm it. The full paper is open access [1]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Rahaman KA, Mukim MSI, Hasan ML, et al. Functional characterization of N-acetyl-L-leucyl-L-lysine supports a peptide prodrug mechanism for TB-500. Biomater Res. 2026;30:0418.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13878642/"
+    }
+   ],
+   "readMin": 2
+  },
+  {
    "slug": "exercise-intensity-hippocampal-mots-c-memory-aging-rat-model-2026",
    "title": "Exercise restores hippocampal MOTS-c and memory in an aging rat model",
    "dek": "A December 2026 study in Aging Brain compared three running protocols in rats with D-galactose-induced aging and found that all of them raised hippocampal levels of the mitochondrial peptide MOTS-c and improved spatial memory.",
