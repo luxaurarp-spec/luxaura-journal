@@ -1,6 +1,81 @@
 {
  "posts": [
   {
+   "slug": "tirzepatide-neuroinflammation-working-memory-mice-lps-2026",
+   "title": "Tirzepatide preserves working memory in mice with brain inflammation, 2026 study finds",
+   "dek": "Researchers at the State University of Rio de Janeiro report that the dual GIP/GLP-1 receptor agonist tirzepatide reduced inflammation-driven behavior changes and preserved Y-maze working memory in mice given lipopolysaccharide into the brain.",
+   "date": "2026-12-29",
+   "topic": "mechanisms",
+   "compounds": [
+    "tirzepatide"
+   ],
+   "keyFindings": [
+    "Lipopolysaccharide (LPS) delivered into the brain caused hyperlocomotion, disorganized exploration and reduced spontaneous alternation in mice [1].",
+    "Seven days of tirzepatide reduced the LPS-induced hyperlocomotion and exploration changes [1].",
+    "Tirzepatide preserved spontaneous alternation in the Y-maze, a measure of hippocampus-dependent working memory [1]."
+   ],
+   "stats": [
+    {
+     "value": "7 days",
+     "label": "Study period in mice"
+    },
+    {
+     "value": "Dec 27, 2026",
+     "label": "Published online"
+    }
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "The question"
+    },
+    {
+     "t": "p",
+     "text": "Tirzepatide is a dual agonist of the GLP-1 and GIP receptors. Researchers at the Laboratory of Morphometry, Metabolism and Cardiovascular Disease at the State University of Rio de Janeiro asked whether it affects behavior and working memory in a mouse model of neuroinflammation [1]."
+    },
+    {
+     "t": "h2",
+     "text": "The study design"
+    },
+    {
+     "t": "p",
+     "text": "Male C57BL/6 mice received lipopolysaccharide (LPS), a bacterial component that triggers inflammation, or saline directly into the brain ventricles. They then received tirzepatide or vehicle over seven days, followed by the Open Field Test and the Y-maze [1]."
+    },
+    {
+     "t": "h2",
+     "text": "What the study found"
+    },
+    {
+     "t": "list",
+     "items": [
+      "LPS caused hyperlocomotion, disrupted the spatial organization of exploration and reduced spontaneous alternation, pointing to impaired hippocampus-dependent working memory [1].",
+      "Tirzepatide reduced the LPS-induced hyperlocomotion and exploration changes [1].",
+      "Tirzepatide preserved spontaneous alternation in the Y-maze [1].",
+      "Statistical analysis showed a strong interaction between inflammation and treatment for spontaneous alternation, meaning the effect on working memory depended on the inflammatory state [1]."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "Where it fits"
+    },
+    {
+     "t": "p",
+     "text": "Incretin receptor agonists are increasingly studied for effects beyond metabolism, including in the brain. This short study adds behavioral evidence from an acute neuroinflammation model. The authors say the underlying mechanisms still need to be worked out [1][2]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Penna-de-Carvalho A, de Oliveira Alves Bittencourt J, Marinho TS, Aguila MB, Mandarim-de-Lacerda CA. Tirzepatide attenuates neuroinflammation-induced alterations in exploratory behavior and working memory in mice. Pharmacol Biochem Behav. 2026;174319.",
+     "url": "https://doi.org/10.1016/j.pbb.2026.174319"
+    },
+    {
+     "label": "PubMed record 43243845 for the same study.",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243845/"
+    }
+   ],
+   "readMin": 2
+  },
+  {
    "slug": "nmrk2-nad-plus-salvage-cardiomyocyte-proliferation-heart-regeneration-mice-cell-stem-cell-2026",
    "title": "NAD+ salvage enzyme NMRK2 drives heart regeneration in mice, Cell Stem Cell study finds",
    "dek": "Researchers at Sun Yat-sen University and Shenzhen Bay Laboratory report that NAD+ made through the NMRK2 salvage route is needed for neonatal mouse hearts to regenerate, and that restoring the pathway in adult mice supported heart muscle cell proliferation after injury.",
