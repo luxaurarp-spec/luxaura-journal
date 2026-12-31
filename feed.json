@@ -1,6 +1,142 @@
 {
  "posts": [
   {
+   "slug": "pept2-slc15a2-nad-plus-transporter-cellular-uptake-molecular-cell-2026",
+   "title": "Scientists identify PepT2 as a transporter that carries intact NAD+ into cells",
+   "dek": "A ShanghaiTech University-led study in Molecular Cell shows that the peptide transporter PepT2 (SLC15A2) moves whole NAD+ molecules into cells from outside, solves its structure bound to NAD+, and links its loss to development and hearing effects in animals.",
+   "date": "2026-12-31",
+   "topic": "mechanisms",
+   "compounds": [
+    "nad-plus"
+   ],
+   "keyFindings": [
+    "Genome-wide CRISPR screens and labeled NAD+ tracing identified PepT2 (SLC15A2) as a high-affinity NAD+ transporter, most important when NAD+ synthesis is compromised [1].",
+    "PepT2 preferentially transported intact NAD+ over its metabolic precursors [1].",
+    "A 3.3 Å cryo-EM structure captured human PepT2 bound to NAD+ [1]."
+   ],
+   "stats": [
+    {
+     "value": "3.3 Å",
+     "label": "Cryo-EM structure resolution"
+    },
+    {
+     "value": "Dec 28, 2026",
+     "label": "Published online"
+    }
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "An open question"
+    },
+    {
+     "t": "p",
+     "text": "NAD+ is a vital redox cofactor and a co-substrate for many enzymes. How cells make it internally is well studied, but whether they can import intact NAD+ directly from outside has been unclear. A team led from the School of Life Science and Technology at ShanghaiTech University, with the Shanghai Institute of Organic Chemistry, set out to find a transporter [1]."
+    },
+    {
+     "t": "h2",
+     "text": "What the study found"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Genome-wide CRISPR screens, RNA sequencing and site-specifically labeled NAD+ isotopes identified the proton-coupled oligopeptide transporter PepT2 (SLC15A2) as a high-affinity NAD+ transporter under stress [1].",
+      "PepT2 was especially important for NAD+ uptake when the cell's own NAD+ biosynthesis was compromised [1].",
+      "A fluorescence-based competition assay showed PepT2 preferentially carries intact NAD+ rather than its precursors [1].",
+      "The team solved a 3.3 Å cryo-EM structure of human PepT2 bound to NAD+ in an inward-open conformation, showing how the transporter recognizes the molecule [1].",
+      "Losing PepT2 counterparts impaired development in the worm C. elegans and increased susceptibility to noise-induced hearing loss in mice [1]."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "Why it matters for peptide and NAD+ research"
+    },
+    {
+     "t": "p",
+     "text": "PepT2 belongs to the same transporter family as PepT1, which carries small peptides such as the tripeptide KPV into intestinal cells [2]. The finding that a peptide transporter also moves NAD+ connects two areas of research. The authors describe PepT2 as a key mediator of extracellular NAD+ uptake and a target for further study of NAD+ balance in aging [1]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Yao Y, Yang B, Ning Y, et al. Identification of SLC15A2/PepT2 as a membrane transporter for NAD+ cellular entry. Mol Cell. 2026.",
+     "url": "https://doi.org/10.1016/j.molcel.2026.12.015"
+    },
+    {
+     "label": "Dalmasso G, et al. PepT1-mediated tripeptide KPV uptake reduces intestinal inflammation. Gastroenterology. 2008;134(1):166-178.",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2431115/"
+    }
+   ],
+   "readMin": 2
+  },
+  {
+   "slug": "nad-plus-primary-cilia-hypothalamus-lysosomes-metabolic-aging-mice-2026",
+   "title": "NAD+ keeps brain cilia and lysosomes healthy in aging mice, Aging Cell study finds",
+   "dek": "Researchers at the University of Ulsan, Seoul National University and Asan Medical Center report that NAD+ levels control primary cilia length and lysosome function in hypothalamic neurons, and that this axis declines with age.",
+   "date": "2026-12-31",
+   "topic": "mechanisms",
+   "compounds": [
+    "nad-plus"
+   ],
+   "keyFindings": [
+    "Depleting NAD+ shortened primary cilia and reduced lysosomal activity in hypothalamic neurons, in a cilia-dependent way [1].",
+    "The repair protein CHMP4B normally moves from around the cilium to lysosomes under stress; faulty cilia impaired this step and disrupted lysosomal calcium signaling [1].",
+    "Aged mice with low hypothalamic NAD+ showed shortened cilia and lysosomal stress, both restored by calorie restriction [1]."
+   ],
+   "stats": [
+    {
+     "value": "Aging Cell",
+     "label": "Journal"
+    },
+    {
+     "value": "Open access",
+     "label": "Full text"
+    }
+   ],
+   "body": [
+    {
+     "t": "h2",
+     "text": "Two cell systems, one link"
+    },
+    {
+     "t": "p",
+     "text": "Primary cilia are hair-like structures on the cell surface that act as signaling hubs, and lysosomes are the cell's recycling centers. A team from the University of Ulsan College of Medicine, Seoul National University College of Medicine and the Asan Institute for Life Science studied how NAD+, an essential metabolic coenzyme, connects the two in hypothalamic neurons, which help regulate metabolism [1]."
+    },
+    {
+     "t": "h2",
+     "text": "What the study found"
+    },
+    {
+     "t": "list",
+     "items": [
+      "Cellular NAD+ levels regulated both primary cilia growth and lysosomal function in hypothalamic neurons [1].",
+      "Depleting NAD+ shortened cilia and reduced lysosomal activity, and the lysosomal effect depended on intact cilia [1].",
+      "Under lysosomal stress, the repair protein CHMP4B normally moves from satellites around the cilium to lysosomes. Defective cilia impaired this move, leading to abnormal lysosomal calcium signaling and lysosomal dysfunction [1].",
+      "Aged mice with hypothalamic NAD+ deficiency showed shortened cilia and lysosomal stress, and calorie restriction restored both [1].",
+      "Calorie restriction improved age-related metabolic dysfunction at least partly through these hypothalamic cilia-dependent mechanisms [1]."
+     ]
+    },
+    {
+     "t": "h2",
+     "text": "Why it matters for NAD+ research"
+    },
+    {
+     "t": "p",
+     "text": "The study identifies a cilium-centered NAD+ signaling network that maintains lysosome health in the brain's metabolic control center, and proposes that its disruption contributes to metabolic aging. The work was done in cells and mice, and the full paper is open access [1][2]."
+    }
+   ],
+   "sources": [
+    {
+     "label": "Park SE, Roh E, Park JW, et al. A cilia-centered nicotinamide adenine dinucleotide (NAD+) signaling network regulates hypothalamic lysosomal homeostasis and metabolic aging. Aging Cell. 2026;25(11):e70745.",
+     "url": "https://doi.org/10.1111/acel.70745"
+    },
+    {
+     "label": "Full text of the same study in PubMed Central (PMC13684318).",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13684318/"
+    }
+   ],
+   "readMin": 2
+  },
+  {
    "slug": "tirzepatide-neuroinflammation-working-memory-mice-lps-2026",
    "title": "Tirzepatide preserves working memory in mice with brain inflammation, 2026 study finds",
    "dek": "Researchers at the State University of Rio de Janeiro report that the dual GIP/GLP-1 receptor agonist tirzepatide reduced inflammation-driven behavior changes and preserved Y-maze working memory in mice given lipopolysaccharide into the brain.",
